@@ -73,5 +73,6 @@ MongoDB 提供的全文搜索支持
   * 需要借助 Mongo Connector 同步数据库与搜索引擎
 
 ### References
+* [结巴分词](https://github.com/fxsjy/jieba)
 * [Text Indexes](http://docs.mongodb.org/manual/core/index-text/)
 * [MongoDB Blog: How to Perform Fuzzy-Matching with Mongo Connector and Elastic Search](http://blog.mongodb.org/post/95839709598/how-to-perform-fuzzy-matching-with-mongo-connector)
