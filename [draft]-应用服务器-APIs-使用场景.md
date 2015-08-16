@@ -4,8 +4,8 @@
 * 位置变化: geo/trace
 
 ### T01-Search
-* 初始化: statistic/tradeReport, search/hot
-* 每隔6秒: statistic/tradeReport, search/hot
+* 初始化: bi/trend
+* 每隔6秒: bi/trend
 * 输入关键字: search/suggestion
 
 ### T02-SearchResult
@@ -14,7 +14,7 @@
 * 搜索: search/search
 
 ### T03-SearchHelper
-* 初始化: search/hotArea, search/hotCategory, search/hotBrand
+* 初始化: bi/trend
 * 输入关键字: search/suggestion
 
 ### T04-CreateTrade
@@ -65,4 +65,3 @@
 * 编辑头像: user/updatePortrait
 * 编辑背景: user/updateBackground
 * 编辑昵称: user/update
-
