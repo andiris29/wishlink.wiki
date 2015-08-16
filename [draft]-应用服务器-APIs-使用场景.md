@@ -1,7 +1,7 @@
 # App
 
 ### N/A
-* 位置变化: geo/trace
+* 位置变化: geo/updateLocation
 
 ### T01-Search
 * 初始化: bi/trend
@@ -24,13 +24,13 @@
 * 初始化: item/query
 * 确定付款: trade/create, trade/prepay, trade/refreshPaymentStatus
 
-### T06-Trade
-* 初始化: trade/queryByItem
+### T06-Item
+* 初始化: item/query, trade/queryByItem
 * 选择城市: trade/queryByItem
-* 抢单: geo/trace, trade/accept
+* 抢单: geo/updateLocation, trade/accept
 
-### T07-Delivery
-* 发货: trade/statusTo
+### T07-Deliver
+* 发货: trade/deliver
 
 ### T08-CreateComplaint [TBD]
 
@@ -44,16 +44,14 @@
 
 ### U02-User_seller
 * 初始化: trade/queryAsSeller
-* 取消抢单: trade/statusTo
-* 发货: trade/statusTo
-* 投诉: trade/statusTo
-* 编辑发货信息: trade/updateLogistic
+* 取消抢单: trade/abandon
+* 投诉: trade/complain
 
 ### U02-User_buyer
 * 初始化: trade/queryAsBuyer
-* 撤单: trade/statusTo
-* 确认收货: trade/statusTo
-* 投诉: trade/statusTo
+* 撤单: trade/cancel
+* 确认收货: trade/receive
+* 投诉: trade/complain
 
 ### U02-User_recommend
 * 初始化: feeding/recommend
