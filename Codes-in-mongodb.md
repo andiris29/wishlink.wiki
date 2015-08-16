@@ -1,5 +1,5 @@
 ### trade.status
-Key|Code|语义|statusOrder|买方显示|买方操作|卖方显示|卖方操作
+Key|Code|语义|order|买方显示|买方操作|卖方显示|卖方操作
 ---|---|---|---|---|---|---|---
 trade.status|0|未接单|a0|未接单|撤单|N/A|N/A
 trade.status|1|已接单|b0|已被接单|撤单、投诉|已抢单|发货、取消抢单、投诉
