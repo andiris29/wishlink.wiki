@@ -42,6 +42,9 @@
 
 ## [TBD] Android
 
+## Geo coding/decoding
+https://developers.google.com/maps/documentation/geocoding/intro
+https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding
 
 ## References
 * [Android - Location Strategies](http://developer.android.com/guide/topics/location/strategies.html)
