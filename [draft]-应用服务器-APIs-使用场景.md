@@ -1,7 +1,7 @@
 # App
 
 ### N/A
-* 位置变化: geo/updateLocation
+* 位置变化: geo/trace
 
 ### T01-Search
 * 初始化: bi/trend
@@ -27,7 +27,7 @@
 ### T06-Item
 * 初始化: item/query, trade/queryByItem
 * 选择城市: trade/queryByItem
-* 抢单: geo/updateLocation, trade/accept
+* 抢单: geo/trace, trade/accept
 
 ### T07-Deliver
 * 发货: trade/deliver
