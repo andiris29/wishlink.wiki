@@ -4,17 +4,17 @@
 * 位置变化: geo/trace
 
 ### T01-Search
-* 初始化: bi/trend
-* 每隔6秒: bi/trend
+* 初始化: search/trend
+* 每隔6秒: search/trend
 * 输入关键字: search/suggestion
 
 ### T02-SearchResult
-* 初始化: search/search
+* 初始化: feeding/search
 * 输入关键字: search/suggestion
-* 搜索: search/search
+* 搜索: feeding/search
 
 ### T03-SearchHelper
-* 初始化: bi/trend
+* 初始化: search/trend
 * 输入关键字: search/suggestion
 
 ### T04-CreateTrade
