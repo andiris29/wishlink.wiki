@@ -48,6 +48,7 @@ https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocodin
 
 ## Country code
 http://www.iso.org/iso/home/standards/country_codes.htm
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3#Uses_and_applications
 
 ## References
 * [Android - Location Strategies](http://developer.android.com/guide/topics/location/strategies.html)
