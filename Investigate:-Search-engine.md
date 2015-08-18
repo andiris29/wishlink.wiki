@@ -31,7 +31,7 @@ MongoDB 提供的全文搜索支持
 
 ### text index
 ```json
-{ nameTags: "text" }
+{ "nameTags": "text" }
 ```
 
 ### aggregate
