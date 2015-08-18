@@ -46,6 +46,9 @@
 https://developers.google.com/maps/documentation/geocoding/intro
 https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding
 
+## Country code
+http://www.iso.org/iso/home/standards/country_codes.htm
+
 ## References
 * [Android - Location Strategies](http://developer.android.com/guide/topics/location/strategies.html)
 * [iOS - Getting the User’s Location](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/CoreLocation/CoreLocation.html)
