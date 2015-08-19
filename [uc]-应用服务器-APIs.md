@@ -42,10 +42,10 @@ trade/payCallback (alipay/wechat callback)
 trade/postpay
 	PaymentService.refreshPayStatus(trade) : void
 trade/assignToMe
+trade/unassign
 trade/deliver
 	PaymentService.notifyDeliver(trade) : void
-trade/receive
-trade/abandon
+trade/receipt
 trade/complain
 trade/cancel
 
