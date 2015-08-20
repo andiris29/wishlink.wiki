@@ -103,6 +103,6 @@
 * wechat/prepay
   * [server-node] WeChatPaymentService.getPrepayId
 * wechat/queryOrder
-  * [server-node] WeChatPaymentService.queryOrder
+  * [server-node] WeChatPaymentService.syncStatus
 * wechat/deliverNotify
-  * [server-node] WeChatPaymentService.notifyDeliver
+  * [server-node] WeChatPaymentService.reverseSyncDelivery
