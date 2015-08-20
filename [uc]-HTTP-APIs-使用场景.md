@@ -20,8 +20,12 @@
   * T02-SearchResult 搜索
 
 ### 搜索建议
+* suggestion/name
+  * T04-CreateWish 输入品名
 * suggestion/country
+  * T04-CreateWish 输入国家
 * suggestion/brand
+  * T04-CreateWish 输入品牌
 * suggestion/any
   * T01-Search 输入关键字
   * T02-SearchResult 输入关键字
@@ -45,7 +49,7 @@
 
 ### 心愿
 * wish/publish
-  * T04-CreateTrade 发布
+  * T04-CreateWish 发布
 * wish/accept
 * wish/reject
 * wish/follow
