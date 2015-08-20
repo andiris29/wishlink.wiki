@@ -1,6 +1,6 @@
 ### 地理位置
 * geo/trace
-  * app-ios SignificantLocationChange
+  * [app-ios] SignificantLocationChange
 
 ### 用户
 * user/loginViaWeixin
@@ -51,8 +51,9 @@
 * wish/publish
   * T04-CreateWish 发布
 * wish/accept
+  * [admin]
 * wish/reject
-* wish/follow
+  * [admin]
 
 ### 商品查询
 * itemFeeding/recommendation
@@ -64,6 +65,7 @@
 * trade/prepay
   * T05-Pay 支付
 * trade/payCallback (alipay/wechat callback)
+  * [server-payment]
 * trade/postpay
   * T05-Pay 支付
 * trade/cancel
@@ -80,6 +82,7 @@
   * U02-User_seller 投诉
   * U02-User_buyer 投诉
 * trade/award
+  * [admin]
 
 ### 交易查询
 * tradeFeeding/asSeller
