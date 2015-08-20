@@ -1,3 +1,5 @@
+# 应用服务器 Nodejs
+
 ### 地理位置
 * geo/trace
   * [app-ios] SignificantLocationChange
@@ -92,3 +94,15 @@
 * tradeFeeding/byItem
   * T06-Item 初始化
   * T06-Item 选择城市
+
+# 分词服务器 Python
+* segmentation/segment
+  * [server-node] SearchService.rebuildName
+
+# 支付服务器 Java
+* wechat/prepay
+  * [server-node] WeChatPaymentService.getPrepayId
+* wechat/queryOrder
+  * [server-node] WeChatPaymentService.queryOrder
+* wechat/deliverNotify
+  * [server-node] WeChatPaymentService.notifyDeliver
