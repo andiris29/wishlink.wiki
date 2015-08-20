@@ -1,0 +1,87 @@
+### 地理位置
+* geo/trace
+  * app-ios SignificantLocationChange
+
+### 用户
+* user/loginViaWeixin
+  * U01-Login 微信登录
+* user/loginViaWeibo
+  * U01-Login 微博登录
+* user/update
+  * U03-UserSetting 编辑昵称
+* user/updatePortrait
+  * U03-UserSetting 编辑头像
+* user/updateBackground
+  * U03-UserSetting 编辑背景
+
+### 搜索
+* search/search
+  * T02-SearchResult 初始化
+  * T02-SearchResult 搜索
+
+### 搜索建议
+* suggestion/country
+* suggestion/brand
+* suggestion/any
+  * T01-Search 输入关键字
+  * T02-SearchResult 输入关键字
+  * T02-SearchHelper 输入关键字
+
+### 搜索趋势
+* trend/any
+  * T01-Search 初始化
+  * T01-Search 每隔6秒
+* trend/country
+  * T03-SearchHelper 初始化
+* trend/brand
+  * T03-SearchHelper 初始化
+* trend/category
+  * T03-SearchHelper 初始化
+
+### 报表
+* report/numTrades
+  * T01-Search 初始化
+  * T01-Search 每隔2秒
+
+### 心愿
+* wish/publish
+  * T04-CreateTrade 发布
+* wish/accept
+* wish/reject
+* wish/follow
+
+### 商品查询
+* itemFeeding/recommendation
+  * U02-User_recommend 初始化
+* itemFeeding/favorite
+  * U02-User_favorite 初始化
+
+### 交易
+* trade/prepay
+  * T05-Pay 支付
+* trade/payCallback (alipay/wechat callback)
+* trade/postpay
+  * T05-Pay 支付
+* trade/cancel
+  * U02-User_buyer 撤单
+* trade/assignToMe
+  * T06-Item 抢单
+* trade/unassign
+  * U02-User_seller 取消抢单
+* trade/deliver
+  * T07-Deliver 发货
+* trade/receipt
+  * U02-User_buyer 确认收货
+* trade/submitArbitration
+  * U02-User_seller 投诉
+  * U02-User_buyer 投诉
+* trade/award
+
+### 交易查询
+* tradeFeeding/asSeller
+  * U02-User_seller 初始化
+* tradeFeeding/asBuyer
+  * U02-User_buyer 初始化
+* tradeFeeding/byItem
+  * T06-Item 初始化
+  * T06-Item 选择城市
