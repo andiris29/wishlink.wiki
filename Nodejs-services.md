@@ -6,15 +6,14 @@
  * 和 db.countries 进行比对后返回。
  * 
  * @param {Object} location
- *      {string} location.lat
- *      {string} location.lng
+ *      {String} location.lat
+ *      {String} location.lng
  * 
  * @param callback function(err, country)
  *      country, entity in db.countries
  */
 GeoService.reverseGeocoding = function(location, callback) {
 };
-
 
 /**
  * 通过经纬度比对距离差。
@@ -33,41 +32,85 @@ GeoService.differentCountries = function(location1, country1, location2, callbac
 };
 ```
 
-### SearchService
+### SearchBuildService
 
 ```javascript
-SearchService.enableSearch = function(item) {
-    // SearchService.rebuildName
-    // SearchService.rebuildCountry
-    // SearchService.rebuildBrand
-    // SearchService.rebuildCategory
+SearchBuildService.enableSearch = function(item) {
+    // SearchBuildService.rebuildName
+    // SearchBuildService.rebuildCountry
+    // SearchBuildService.rebuildBrand
+    // SearchBuildService.rebuildCategory
 };
 
-SearchService.rebuildName = function(item) {
-    // SearchService._syncWords
+SearchBuildService.rebuildName = function(item) {
+    // SearchBuildService._syncWords
 };
 
-SearchService.rebuildCountry = function(item) {
-    // SearchService._syncWords
+SearchBuildService.rebuildCountry = function(item) {
+    // SearchBuildService._syncWords
 };
 
-SearchService.rebuildBrand = function(item) {
-    // SearchService._syncWords
+SearchBuildService.rebuildBrand = function(item) {
+    // SearchBuildService._syncWords
 };
 
-SearchService.rebuildCategory = function(item) {
-    // SearchService._syncWords
+SearchBuildService.rebuildCategory = function(item) {
+    // SearchBuildService._syncWords
 };
 
-SearchService._syncWords = function(type, decreasedWords, decreasedWeight, increasedWords, increasedWeight) {
+SearchBuildService._syncWords = function(type, decreasedWords, decreasedWeight, increasedWords, increasedWeight) {
 };
 
-SearchService.recalculateWeight = function(item) {
-    // SearchService._syncWeright
+SearchBuildService.recalculateWeight = function(item) {
+    // SearchBuildService._syncWeright
 };
 
-SearchService._syncWeright = function(type, words, weight) {
+SearchBuildService._syncWeight = function(type, words, weight) {
 };
+```
+
+### SearchBuildService
+
+```javascript
+SearchTrendService.query = function(pageNo, pageSize, callback) {
+};
+
+/**
+ * 查询 db.items，按照 weight 倒叙
+ * 
+ * @param {Int} pageNo
+ * @param {Int} pageSize
+ * 
+ * @param callback function(err, items)
+ *      {Array<db.item>} items
+ *      
+ */
+SearchTrendService.queryItems = function(pageNo, pageSize, callback) {
+};
+
+/**
+ * 查询 db.words 中 type 为品牌的数据，按照 weight 倒叙
+ * populate TBD
+ * 
+ * @param {Int} pageNo
+ * @param {Int} pageSize
+ * 
+ * @param callback function(err, brands)
+ *      {Array<db.brand>} brands
+ *      
+ */
+SearchTrendService.queryBrands = function(pageNo, pageSize, callback) {
+};
+
+SearchTrendService.queryCounties = function(pageNo, pageSize, callback) {
+};
+
+SearchTrendService.queryCategories = function(pageNo, pageSize, callback) {
+};
+
+SearchTrendService.queryItemsByCountry = function(_id, pageNo, pageSize, callback) {
+};
+
 ```
 
 ### PaymentService
