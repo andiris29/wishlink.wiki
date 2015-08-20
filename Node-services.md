@@ -30,5 +30,42 @@ GeoService.reverseGeocoding = function(location, callback) {
  */
 GeoService.differentCountries = function(location1, country1, location2, callback) {
 };
+```
 
+### SearchService
+
+```javascript
+
+SearchService.enableSearch = function(item) {
+    // SearchService.rebuildName
+    // SearchService.rebuildCountry
+    // SearchService.rebuildBrand
+    // SearchService.rebuildCategory
+};
+
+SearchService.rebuildName = function(item) {
+    // SearchService._syncWords
+};
+
+SearchService.rebuildCountry = function(item) {
+    // SearchService._syncWords
+};
+
+SearchService.rebuildBrand = function(item) {
+    // SearchService._syncWords
+};
+
+SearchService.rebuildCategory = function(item) {
+    // SearchService._syncWords
+};
+
+SearchService._syncWords = function(type, decreasedWords, decreasedWeight, increasedWords, increasedWeight) {
+};
+
+SearchService.recalculateWeight = function(item) {
+    // SearchService._syncWeright
+};
+
+SearchService._syncWeright = function(type, words, weight) {
+};
 ```
