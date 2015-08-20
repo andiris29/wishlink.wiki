@@ -95,6 +95,14 @@
   * T06-Item 初始化
   * T06-Item 选择城市
 
+### 数据维护
+* maintain/syncCountries
+  * [admin]
+* maintain/syncBrands
+  * [admin]
+* maintain/syncCategories
+  * [admin]
+
 # 分词服务器 Python
 * segmentation/segment
   * [server-node] SearchService.rebuildName
