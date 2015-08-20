@@ -2,6 +2,9 @@
 
 ```javascript
 /**
+ * 通过 Google reverseGeocoding api 查询地理位置。
+ * 和 db.countries 进行比对后返回。
+ * 
  * @param {Object} location
  *      {string} location.lat
  *      {string} location.lng
@@ -14,6 +17,10 @@ GeoService.reverseGeocoding = function(location, callback) {
 
 
 /**
+ * 通过经纬度比对距离差。
+ * 如果距离差比较小直接返回 false；
+ * 如果距离差比较大则通过 GeoService.reverseGeocoding 比对国家信息。
+ * 
  * @param {Object} location1
  * @param {db.country} country1
  * @param {Object} location2
