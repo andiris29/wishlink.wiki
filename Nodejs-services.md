@@ -2,9 +2,9 @@
 
 ```javascript
 /**
- * @param location plainobject
- *      location.lat string
- *      location.lng string
+ * @param {Object} location
+ *      {string} location.lat
+ *      {string} location.lng
  * 
  * @param callback function(err, country)
  *      country, entity in db.countries
@@ -14,18 +14,12 @@ GeoService.reverseGeocoding = function(location, callback) {
 
 
 /**
- * @param location1 plainobject
- *      location1.lat string
- *      location1.lng string
- * 
- * @param country1 entity in db.countries
- * 
- * @param location2 plainobject
- *      location2.lat string
- *      location2.lng string
+ * @param {Object} location1
+ * @param {db.country} country1
+ * @param {Object} location2
  * 
  * @param callback function(err, differentCountries)
- *      differentCountries boolean
+ *      {boolean} differentCountries
  *      
  */
 GeoService.differentCountries = function(location1, country1, location2, callback) {
@@ -35,7 +29,6 @@ GeoService.differentCountries = function(location1, country1, location2, callbac
 ### SearchService
 
 ```javascript
-
 SearchService.enableSearch = function(item) {
     // SearchService.rebuildName
     // SearchService.rebuildCountry
@@ -67,5 +60,38 @@ SearchService.recalculateWeight = function(item) {
 };
 
 SearchService._syncWeright = function(type, words, weight) {
+};
+```
+
+### PaymentService
+
+```javascript
+PaymentService.getPrepayId = function(trade, callback) {
+};
+
+PaymentService.syncStatus = function(trade, callback) {
+};
+
+PaymentService.reverseSyncDelivery = function(trade, callback) {
+};
+
+/**
+ * 退款，将钱从平台账户转至买家账户。不会修改交易本身
+ * 
+ * @param {db.trade} trade
+ * @param {function} callback
+ *      function(err)
+ */
+PaymentService.refund = function(trade, callback) {
+};
+
+/**
+ * 支付，将钱从平台账户转至卖家账户。不会修改交易本身
+ * 
+ * @param {db.trade} trade
+ * @param {function} callback
+ *      function(err)
+ */
+PaymentService.pay = function(trade, callback) {
 };
 ```
