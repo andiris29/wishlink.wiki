@@ -5,12 +5,15 @@
  * 通过 Google reverseGeocoding api 查询地理位置。
  * 和 db.countries 进行比对后返回。
  * 
- * @param {Object} location
- *      {String} location.lat
- *      {String} location.lng
- * 
- * @param callback function(err, country)
- *      country, entity in db.countries
+ * @param {object} location
+ * @param {number} location.lat
+ * @param {number} location.lng
+ * @param {reverseGeocoding~callback} callback
+ */
+/**
+ * @callback reverseGeocoding~callback
+ * @param {string} err
+ * @param {db.countries} country
  */
 GeoService.reverseGeocoding = function(location, callback) {
 };
@@ -20,13 +23,15 @@ GeoService.reverseGeocoding = function(location, callback) {
  * 如果距离差比较小直接返回 false；
  * 如果距离差比较大则通过 GeoService.reverseGeocoding 比对国家信息。
  * 
- * @param {Object} location1
+ * @param {object} location1
  * @param {db.country} country1
- * @param {Object} location2
- * 
- * @param callback function(err, differentCountries)
- *      {boolean} differentCountries
- *      
+ * @param {object} location2
+ * @param {differentCountries~callback} callback
+ */
+/**
+ * @callback differentCountries~callback
+ * @param {string} err
+ * @param {boolean} differentCountries
  */
 GeoService.differentCountries = function(location1, country1, location2, callback) {
 };
@@ -43,10 +48,12 @@ GeoService.differentCountries = function(location1, country1, location2, callbac
  * 		rebuildCategory 以获得 categoryRef, categoryWords
  * 
  * @param {db.item} item
- *
- * @param callback function(err, item)
- *      {db.item} item
- *      
+ * @param {enableSearch~callback} callback
+ */
+/**
+ * @callback enableSearch~callback
+ * @param {string} err
+ * @param {db.item} item
  */
 SearchBuildService.enableSearch = function(item, callback) {
 };
@@ -56,13 +63,14 @@ SearchBuildService.enableSearch = function(item, callback) {
  * 通过 _syncWords 将分词结果同步到 db.words
  * 
  * @param {db.item} item
- *
- * @param callback function(err, item)
- *      {db.item} item
- *      
+ * @param {rebuildName~callback} callback
+ */
+/**
+ * @callback rebuildName~callback
+ * @param {string} err
+ * @param {db.item} item
  */
 SearchBuildService.rebuildName = function(item, callback) {
-    // SearchBuildService._syncWords
 };
 
 /**
@@ -72,10 +80,12 @@ SearchBuildService.rebuildName = function(item, callback) {
  * 通过 _syncWords 将分词结果同步到 db.words
  * 
  * @param {db.item} item
- * 
- * @param callback function(err, item)
- *      {db.item} item
- *      
+ * @param {rebuildCountry~callback} callback
+ */
+/**
+ * @callback rebuildCountry~callback
+ * @param {string} err
+ * @param {db.item} item
  */
 SearchBuildService.rebuildCountry = function(item, callback) {
 };
@@ -94,10 +104,12 @@ SearchBuildService.rebuildBrand = function(item, callback) {
  * 通过 _syncWords 将分词结果同步到 db.words
  * 
  * @param {db.item} item
- * 
- * @param callback function(err, item)
- *      {db.item} item
- *      
+ * @param {rebuildCategory~callback} callback
+ */
+/**
+ * @callback rebuildCategory~callback
+ * @param {string} err
+ * @param {db.item} item
  */
 SearchBuildService.rebuildCategory = function(item, callback) {
 };
@@ -108,8 +120,15 @@ SearchBuildService.rebuildCategory = function(item, callback) {
  * weight = A * 1 + B * 4
  * 通过 _syncWeight 将计算结果同步到 db.words 中
  * 
+ * @param {db.item} item
+ * @param {recalculateWeight~callback} callback
  */
-SearchBuildService.recalculateWeight = function(item. callback) {
+/**
+ * @callback recalculateWeight~callback
+ * @param {string} err
+ * @param {db.item} item
+ */
+SearchBuildService.recalculateWeight = function(item, callback) {
 };
 
 /**
@@ -120,9 +139,11 @@ SearchBuildService.recalculateWeight = function(item. callback) {
  * @param {Array} fromWords
  * @param {Array} toWords
  * @param {Int} weight
- * 
- * @param callback function(err)
- *      
+ * @param {_syncWords~callback} callback
+ */
+/**
+ * @callback _syncWords~callback
+ * @param {string} err
  */
 SearchBuildService._syncWords = function(type, fromWords, toWords, weight, callback) {
 };
@@ -135,9 +156,11 @@ SearchBuildService._syncWords = function(type, fromWords, toWords, weight, callb
  * @param {Array} words
  * @param {Int} fromWeight
  * @param {Int} toWeight
- * 
- * @param callback function(err)
- *      
+ * @param {_syncWeight~callback} callback
+ */
+/**
+ * @callback _syncWeight~callback
+ * @param {string} err
  */
 SearchBuildService._syncWeight = function(type, words, fromWeight, toWeight) {
 };
@@ -154,10 +177,12 @@ SearchTrendService.query = function(pageNo, pageSize, callback) {
  * 
  * @param {Int} pageNo
  * @param {Int} pageSize
- * 
- * @param callback function(err, items)
- *      {Array<db.item>} items
- *      
+ * @param {queryItems~callback} callback
+ */
+/**
+ * @callback queryItems~callback
+ * @param {string} err
+ * @param {db.item[]} items
  */
 SearchTrendService.queryItems = function(pageNo, pageSize, callback) {
 };
@@ -174,10 +199,12 @@ SearchTrendService.queryItemsByCountry = function(_id, pageNo, pageSize, callbac
  * 
  * @param {Int} pageNo
  * @param {Int} pageSize
- * 
- * @param callback function(err, brands)
- *      {Array<db.brand>} brands
- *      
+ * @param {queryCounties~callback} callback
+ */
+/**
+ * @callback queryCounties~callback
+ * @param {string} err
+ * @param {db.county[]} countries
  */
 SearchTrendService.queryCounties = function(pageNo, pageSize, callback) {
 };
@@ -220,8 +247,11 @@ PaymentService.reverseSyncDelivery = function(trade, callback) {
  * 退款，将钱从平台账户转至买家账户。不会修改交易本身
  * 
  * @param {db.trade} trade
- * @param {function} callback
- *      function(err)
+ * @param {refund~callback} callback
+ */
+/**
+ * @callback refund~callback
+ * @param {string} err
  */
 PaymentService.refund = function(trade, callback) {
 };
@@ -230,8 +260,11 @@ PaymentService.refund = function(trade, callback) {
  * 支付，将钱从平台账户转至卖家账户。不会修改交易本身
  * 
  * @param {db.trade} trade
- * @param {function} callback
- *      function(err)
+ * @param {pay~callback} callback
+ */
+/**
+ * @callback pay~callback
+ * @param {string} err
  */
 PaymentService.pay = function(trade, callback) {
 };
