@@ -20,8 +20,9 @@ GeoService.reverseGeocoding = function(location, callback) {
 
 /**
  * 通过经纬度比对距离差。
- * 如果距离差比较小直接返回 false；
- * 如果距离差比较大则通过 GeoService.reverseGeocoding 比对国家信息。
+ * 如果距离差比较大则通过 GeoService.reverseGeocoding 比对国家信息，
+ * 如果获得到国家信息和 country1 不同，则新国家作为 country2 返回，
+ * 其他情况返回 null。
  * 
  * @param {object} location1
  * @param {db.country} country1
@@ -31,7 +32,7 @@ GeoService.reverseGeocoding = function(location, callback) {
 /**
  * @callback differentCountries~callback
  * @param {string} err
- * @param {boolean} differentCountries
+ * @param {db.country} country2
  */
 GeoService.differentCountries = function(location1, country1, location2, callback) {
 };
@@ -135,10 +136,10 @@ SearchBuildService.recalculateWeight = function(item, callback) {
  * 比较 fromWords 和 toWords 以找出减少／增加的 word
  * 调整 db.words 中相应数据的 weight
  * 
- * @param {Code} type
- * @param {Array} fromWords
- * @param {Array} toWords
- * @param {Int} weight
+ * @param {code} type
+ * @param {string[]} fromWords
+ * @param {string[]} toWords
+ * @param {int} weight
  * @param {_syncWords~callback} callback
  */
 /**
@@ -152,10 +153,10 @@ SearchBuildService._syncWords = function(type, fromWords, toWords, weight, callb
  * 比较 fromWords 和 toWords 以找出减少／增加的 word
  * 调整 db.words 中相应数据的 weight
  * 
- * @param {Code} type
- * @param {Array} words
- * @param {Int} fromWeight
- * @param {Int} toWeight
+ * @param {code} type
+ * @param {string[]} words
+ * @param {int} fromWeight
+ * @param {int} toWeight
  * @param {_syncWeight~callback} callback
  */
 /**
@@ -175,8 +176,8 @@ SearchTrendService.query = function(pageNo, pageSize, callback) {
 /**
  * 查询 db.items，按照 weight 倒叙
  * 
- * @param {Int} pageNo
- * @param {Int} pageSize
+ * @param {int} pageNo
+ * @param {int} pageSize
  * @param {queryItems~callback} callback
  */
 /**
@@ -197,8 +198,8 @@ SearchTrendService.queryItemsByCountry = function(_id, pageNo, pageSize, callbac
  * 查询 db.words 中 type 为国家的数据，根据 ref 做数据聚集，按照 weight 倒叙
  * Populate ref
  * 
- * @param {Int} pageNo
- * @param {Int} pageSize
+ * @param {int} pageNo
+ * @param {int} pageSize
  * @param {queryCounties~callback} callback
  */
 /**
