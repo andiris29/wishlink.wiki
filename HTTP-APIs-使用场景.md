@@ -66,7 +66,7 @@
 ### 交易
 * trade/prepay
   * T05-Pay 支付
-* trade/payCallback (alipay/wechat callback)
+* trade/payCallback
   * [server-payment]
 * trade/postpay
   * T05-Pay 支付
