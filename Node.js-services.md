@@ -60,7 +60,7 @@ SearchBuildService.enableSearch = function(item, callback) {
 };
 
 /**
- * 访问分词服务器获得 item.name 的分词，保存到 item.nameWords
+ * 调用分词服务获得 item.name 的分词，保存到 item.nameWords
  * 通过 _syncWords 将分词结果同步到 db.words
  * 
  * @param {db.item} item
@@ -167,23 +167,98 @@ SearchBuildService._syncWeight = function(type, words, fromWeight, toWeight) {
 };
 ```
 
+### SearchService
+```javascript
+/**
+ * 调用分词服务获得 keyword 的分词
+ * 通过全文检索查询 db.items，按 textScore 排序
+ *
+ * @param {string} keyword
+ * @param {int} pageNo
+ * @param {int} pageSize
+ * @param {search~callback} callback
+ */
+/**
+ * @callback search~callback
+ * @param {string} err
+ * @param {db.item[]} items
+ */
+SearchService.search = function(keyword, pageNo, pageSize, callback) {
+};
+```
+
+### SearchSuggestionService
+```javascript
+/**
+ * @param {string} keyword
+ * @param {queryXxx~callback} callback
+ */
+/**
+ * @callback queryXxx~callback
+ * @param {string} err
+ * @param {string[]} suggestions
+ */
+SearchSuggestionService.queryXxx = function(keyword, pageNo, pageSize, callback) {
+};
+/**
+ * 查询 db.words 中 word 以 keyword 开头的数据
+ * Populate type 为 item 的数据
+ * 将 item.name 以及其他 word.word 组成 suggestions 返回
+ */
+SearchSuggestionService.queryAny = function(keyword, pageNo, pageSize, callback) {
+};
+
+/**
+ * 查询 db.items 中 name 以 keyword 开头的数据
+ * 将 item.name 组成 suggestions 返回
+ */
+SearchSuggestionService.queryName = function(keyword, pageNo, pageSize, callback) {
+};
+/**
+ * 查询 db.words 中 type 为国家的数据，按照 weight 排序
+ * 将 word.word 组成 suggestions 返回
+ */
+SearchSuggestionService.queryCountry = function(keyword, pageNo, pageSize, callback) {
+};
+/**
+ * 类似 SearchSuggestionService.queryCountry
+ */
+SearchSuggestionService.queryBrand = function(keyword, pageNo, pageSize, callback) {
+};
+```
+
 ### SearchTrendService
 
 ```javascript
-SearchTrendService.query = function(pageNo, pageSize, callback) {
+/**
+ * @param {int} pageNo
+ * @param {int} pageSize
+ * @param {queryXxx~callback} callback
+ */
+/**
+ * @callback queryXxx~callback
+ * @param {string} err
+ * @param {trendobject[]} trends
+ * @param {string} trends[].name
+ * @param {string} trends[].icon
+ * @param {int} trends[].weight
+ */
+SearchTrendService.queryXxx = function(pageNo, pageSize, callback) {
+};
+/**
+ * 并发调用
+ * 		SearchTrendService.queryItems, 占 pageSize 的 30%
+ * 		SearchTrendService.queryCounties, 占 pageSize 的 30%
+ * 		SearchTrendService.queryBrands, 占 pageSize 的 20%
+ * 		SearchTrendService.queryCategories, 占 pageSize 的 20%
+ * 将返回内容组合成数组返回
+ */
+SearchTrendService.queryKeywords = function(pageNo, pageSize, callback) {
 };
 
 /**
  * 查询 db.items，按照 weight 倒叙
- * 
- * @param {int} pageNo
- * @param {int} pageSize
- * @param {queryItems~callback} callback
- */
-/**
- * @callback queryItems~callback
- * @param {string} err
- * @param {db.item[]} items
+ * 将 items 包装成 trendobject 返回
  */
 SearchTrendService.queryItems = function(pageNo, pageSize, callback) {
 };
@@ -195,17 +270,9 @@ SearchTrendService.queryItemsByCountry = function(_id, pageNo, pageSize, callbac
 };
 
 /** 
- * 查询 db.words 中 type 为国家的数据，根据 ref 做数据聚集，按照 weight 倒叙
+ * 查询 db.words 中 type 为国家的数据，根据 ref 做数据聚集，按照 weight 排序
  * Populate ref
- * 
- * @param {int} pageNo
- * @param {int} pageSize
- * @param {queryCounties~callback} callback
- */
-/**
- * @callback queryCounties~callback
- * @param {string} err
- * @param {db.county[]} countries
+ * 将 countries 包装成 trendobject 返回
  */
 SearchTrendService.queryCounties = function(pageNo, pageSize, callback) {
 };
@@ -216,7 +283,7 @@ SearchTrendService.queryCounties = function(pageNo, pageSize, callback) {
 SearchTrendService.queryBrands = function(pageNo, pageSize, callback) {
 };
 
-/** 
+/**
  * 类似 SearchTrendService.queryBrands  
  */
 SearchTrendService.queryCategories = function(pageNo, pageSize, callback) {

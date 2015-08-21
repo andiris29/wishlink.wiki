@@ -34,7 +34,7 @@
   * T02-SearchHelper 输入关键字
 
 ### 搜索趋势
-* trend/any
+* trend/keywords
   * T01-Search 初始化
   * T01-Search 每隔6秒
 * trend/country

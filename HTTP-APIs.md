@@ -2,7 +2,7 @@
 
 ### 通用
 
-* $通用
+* [all]
 ```javascript
 /**
  * @return {object} res.metadata
@@ -13,7 +13,7 @@
  */
 ```
 
-* $支持翻页
+* [paging]
 ```javascript
 /**
  * @param {int} [req.pageNo=1] 页号，起始为 1
@@ -21,13 +21,10 @@
  * 
  * @return {int} res.metadata.numPages 总页数
  * @return {int} res.metadata.numTotal 总数量
- * 
- * @return {string} res.metadata.err.code
- * 		ERR_NO_MORE_PAGES
  */
 ```
 
-* $登录验证
+* [loginValidation]
 ```javascript
 /**
  * @return {string} res.metadata.err.code
@@ -45,7 +42,7 @@
  * 
  * 如果 A 查询失败，或 B 获取到新国家信息成功
  * 		更新当前 geoTrace.countryRef
- * 		如果新国家不是中国，调用 NotificationService.TBD
+ * 		如果新国家 country.iso3166 不是 CHN，调用 NotificationService.TBD
  * 
  * @method post
  * 
@@ -92,47 +89,71 @@
 ```
 
 ### 搜索
-* search/search
+* search/search [paging]
 ```javascript
 /**
- * TBD
+ * 调用 SearchTrendService.queryKeywords
+ * 
+ * @param {string} req.keyword
+ * 
+ * @return {db.item[]} res.data.items
  */
 ```
 
 ### 搜索建议
-* suggestion/name
+* suggestion/any [paging]
 ```javascript
 /**
- * TBD
+ * 调用 SearchSuggestionService.queryAny
+ * 
+ * @param {string} req.keyword
+ * 
+ * @return {string[]} res.data.keywords
  */
 ```
 
-* suggestion/country
+* suggestion/name [paging]
 ```javascript
 /**
- * TBD
+ * 调用 SearchSuggestionService.queryName
+ * 
+ * @param {string} req.keyword
+ * 
+ * @return {string[]} res.data.keywords
  */
 ```
 
-* suggestion/brand
+* suggestion/country [paging]
 ```javascript
 /**
- * TBD
+ * 调用 SearchSuggestionService.queryCountry
+ * 
+ * @param {string} req.keyword
+ * 
+ * @return {string[]} res.data.keywords
  */
 ```
 
-* suggestion/any
+* suggestion/brand [paging]
 ```javascript
 /**
- * TBD
+ * 调用 SearchSuggestionService.queryBrand
+ * 
+ * @param {string} req.keyword
+ * 
+ * @return {string[]} res.data.keywords
  */
 ```
 
 ### 搜索趋势
-* trend/any
+* trend/keywords
 ```javascript
 /**
- * TBD
+ * 调用 SearchTrendService.queryKeywords
+ * 
+ * @return {object[]} res.data.keywords
+ * @return {string} res.data.keywords[].keyword
+ * @return {string} res.data.keywords[].weight
  */
 ```
 
