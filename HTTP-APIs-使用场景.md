@@ -96,11 +96,11 @@
   * T06-Item 选择城市
 
 ### 数据维护
-* maintain/syncCountries
+* maintenance/rebuildCountries
   * [admin]
-* maintain/syncBrands
+* maintenance/rebuildBrands
   * [admin]
-* maintain/syncCategories
+* maintenance/rebuildCategories
   * [admin]
 
 # 分词服务器 Python
