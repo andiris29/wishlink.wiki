@@ -49,21 +49,22 @@
   * T01-Search 初始化
   * T01-Search 每隔2秒
 
-### 心愿
-* wish/publish
+### 商品
+* item/publish
   * T04-CreateWish 发布
-* wish/accept
+* item/approve
   * [admin]
-* wish/reject
+* item/disapprove
   * [admin]
 
-### 商品查询
 * itemFeeding/recommendation
   * U02-User_recommend 初始化
 * itemFeeding/favorite
   * U02-User_favorite 初始化
 
 ### 交易
+* trade/create
+  * T04-CreateWish 发布
 * trade/prepay
   * T05-Pay 支付
 * trade/payCallback
@@ -86,7 +87,6 @@
 * trade/award
   * [admin]
 
-### 交易查询
 * tradeFeeding/asSeller
   * U02-User_seller 初始化
 * tradeFeeding/asBuyer

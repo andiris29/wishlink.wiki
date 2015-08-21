@@ -238,7 +238,7 @@ SearchSuggestionService.queryBrand = function(keyword, pageNo, pageSize, callbac
 /**
  * @callback queryXxx~callback
  * @param {string} err
- * @param {trendobject[]} trends
+ * @param {object[]} trends
  * @param {string} trends[].name
  * @param {string} trends[].icon
  * @param {int} trends[].weight
@@ -258,21 +258,15 @@ SearchTrendService.queryKeywords = function(pageNo, pageSize, callback) {
 
 /**
  * 查询 db.items，按照 weight 倒叙
- * 将 items 包装成 trendobject 返回
+ * 将 items 包装成 object 返回
  */
 SearchTrendService.queryItems = function(pageNo, pageSize, callback) {
-};
-
-/**
- * 类似 SearchTrendService.queryItems
- */
-SearchTrendService.queryItemsByCountry = function(_id, pageNo, pageSize, callback) {
 };
 
 /** 
  * 查询 db.words 中 type 为国家的数据，根据 ref 做数据聚集，按照 weight 排序
  * Populate ref
- * 将 countries 包装成 trendobject 返回
+ * 将 countries 包装成 object 返回
  */
 SearchTrendService.queryCounties = function(pageNo, pageSize, callback) {
 };
@@ -337,6 +331,8 @@ PaymentService.refund = function(trade, callback) {
 PaymentService.pay = function(trade, callback) {
 };
 ```
+
+### TradeService TBD
 
 ### NotificationService TBD
 

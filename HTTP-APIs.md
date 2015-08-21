@@ -2,7 +2,7 @@
 
 ### 通用
 
-* [all]
+* [*]
 ```javascript
 /**
  * @return {object} res.metadata
@@ -18,17 +18,24 @@
 /**
  * @param {int} [req.pageNo=1] 页号，起始为 1
  * @param {int} [req.pageSize=10] 每页数量
- * 
  * @return {int} res.metadata.numPages 总页数
  * @return {int} res.metadata.numTotal 总数量
  */
 ```
 
-* [loginValidation]
+* [validateLogin]
 ```javascript
 /**
  * @return {string} res.metadata.err.code
  * 		ERR_NOT_LOGGED_IN
+ */
+```
+
+* [validateAdmin]
+```javascript
+/**
+ * @return {string} res.metadata.err.code
+ * 		ERR_PERMISSION_DENIED
  */
 ```
 
@@ -45,7 +52,6 @@
  * 		如果新国家 country.iso3166 不是 CHN，调用 NotificationService.TBD
  * 
  * @method post
- * 
  * @param {number} req.device
  * @param {number} req.location.lat
  * @param {number} req.location.lng
@@ -93,22 +99,26 @@
 ```javascript
 /**
  * 调用 SearchTrendService.queryKeywords
- * 
+ * @method get
  * @param {string} req.keyword
- * 
  * @return {db.item[]} res.data.items
  */
 ```
 
 ### 搜索建议
+* suggestion/* [paging]
+```javascript
+/**
+ * @method get
+ * @param {string} req.keyword
+ * @return {string[]} res.data.suggestions
+ */
+```
+
 * suggestion/any [paging]
 ```javascript
 /**
  * 调用 SearchSuggestionService.queryAny
- * 
- * @param {string} req.keyword
- * 
- * @return {string[]} res.data.keywords
  */
 ```
 
@@ -116,10 +126,6 @@
 ```javascript
 /**
  * 调用 SearchSuggestionService.queryName
- * 
- * @param {string} req.keyword
- * 
- * @return {string[]} res.data.keywords
  */
 ```
 
@@ -127,10 +133,6 @@
 ```javascript
 /**
  * 调用 SearchSuggestionService.queryCountry
- * 
- * @param {string} req.keyword
- * 
- * @return {string[]} res.data.keywords
  */
 ```
 
@@ -138,43 +140,46 @@
 ```javascript
 /**
  * 调用 SearchSuggestionService.queryBrand
- * 
- * @param {string} req.keyword
- * 
- * @return {string[]} res.data.keywords
  */
 ```
 
 ### 搜索趋势
+* trend/* [paging]
+```javascript
+/**
+ * @method get
+ * @return {object[]} res.data.trends
+ * @return {string} res.data.trends[].name
+ * @return {int} res.data.trends[].weight
+ * @return {string} [res.data.trends[].icon]
+ */
+```
+
 * trend/keywords
 ```javascript
 /**
  * 调用 SearchTrendService.queryKeywords
- * 
- * @return {object[]} res.data.keywords
- * @return {string} res.data.keywords[].keyword
- * @return {string} res.data.keywords[].weight
  */
 ```
 
 * trend/country
 ```javascript
 /**
- * TBD
+ * 调用 SearchTrendService.queryItems
  */
 ```
 
 * trend/brand
 ```javascript
 /**
- * TBD
+ * 调用 SearchTrendService.queryCounties
  */
 ```
 
 * trend/category
 ```javascript
 /**
- * TBD
+ * 调用 SearchTrendService.queryBrands
  */
 ```
 
@@ -182,34 +187,53 @@
 * report/numTrades
 ```javascript
 /**
- * TBD
+ * 聚集 db.trade 获得所有订单数量，以及完成订单数量
+ * 
+ * @method get
+ * @return {int} res.data.numTrades
+ * @return {int} res.data.numCompleteTrades
  */
 ```
 
-### 心愿
-* wish/publish
+### 商品
+* item/* [validateLogin]
+/**
+ * @method post
+ * @param {string} req._id 除了 item/create
+ * @return {db.item} res.data.item
+ */
+
+* item/create
 ```javascript
 /**
- * TBD
+ * 保存上传的 1-4 张图片，保存原图以及压缩图 _640 _320 _160，并传输图片到 CDN 服务器
+ * 创建 db.item
+ *
+ * @param {string} req.name
+ * @param {string} req.brand
+ * @param {string} req.country
+ * @param {number} req.price
+ * @param {string} req.spec
+ * @param {string} [req.comment]
  */
 ```
 
-* wish/accept
+* item/approve [validateAdmin]
 ```javascript
 /**
- * TBD
+ * 将 item.approved 更新为 true
+ * 将 itemRef 为该 item 的 trade.status 更新为审核通过
  */
 ```
 
-* wish/reject
+* item/disapprove [validateAdmin]
 ```javascript
 /**
- * TBD
+ * 将 item.approved 更新为 false
+ * 将 itemRef 为该 item 的 trade.status 更新为审核未通过
  */
 ```
 
-
-### 商品查询
 * itemFeeding/recommendation
 ```javascript
 /**
@@ -225,6 +249,23 @@
 ```
 
 ### 交易
+* trade/* [validateLogin]
+/**
+ * @method post
+ * @param {string} req._id 除了 trade/create
+ * @return {db.trade} res.data.trade
+ */
+
+* trade/create
+```javascript
+/**
+ * 创建 db.trade
+ *
+ * @param {string} req.itemRef
+ * @param {int} req.quantity
+ */
+```
+
 * trade/prepay
 ```javascript
 /**
@@ -295,7 +336,6 @@
  */
 ```
 
-### 交易查询
 * tradeFeeding/asSeller
 ```javascript
 /**
