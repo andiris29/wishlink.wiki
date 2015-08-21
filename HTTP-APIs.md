@@ -54,3 +54,39 @@
  * @param {number} req.location.lng
  */
 ```
+
+### 用户
+* user/loginViaWeixin
+```javascript
+/**
+ * 参考倾秀
+ */
+```
+
+* user/loginViaWeibo
+```javascript
+/**
+ * 参考倾秀
+ */
+```
+
+* user/update
+```javascript
+/**
+ * 参考倾秀
+ */
+```
+
+* user/updatePortrait
+```javascript
+/**
+ * 参考倾秀
+ */
+```
+
+* user/updateBackground
+```javascript
+/**
+ * 参考倾秀
+ */
+```
