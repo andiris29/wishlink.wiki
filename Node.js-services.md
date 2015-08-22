@@ -136,7 +136,7 @@ SearchBuildService.recalculateWeight = function(item, callback) {
  * 比较 fromWords 和 toWords 以找出减少／增加的 word
  * 调整 db.words 中相应数据的 weight
  * 
- * @param {code} type
+ * @param {int} type
  * @param {string[]} fromWords
  * @param {string[]} toWords
  * @param {int} weight
@@ -153,7 +153,7 @@ SearchBuildService._syncWords = function(type, fromWords, toWords, weight, callb
  * 比较 fromWords 和 toWords 以找出减少／增加的 word
  * 调整 db.words 中相应数据的 weight
  * 
- * @param {code} type
+ * @param {int} type
  * @param {string[]} words
  * @param {int} fromWeight
  * @param {int} toWeight
@@ -332,7 +332,24 @@ PaymentService.pay = function(trade, callback) {
 };
 ```
 
-### TradeService TBD
+### TradeService
+/**
+ * 支付，将钱从平台账户转至卖家账户。不会修改交易本身
+ * 
+ * @param {db.user._id} operatorId
+ * @param {db.trade} trade
+ * @param {int} toStatus
+ * @param {string} comment
+ * @param {statusTo~callback} callback
+ */
+/**
+ * @callback statusTo~callback
+ * @param {string} err
+ * @param {db.trade} trade
+ */
+TradeService.statusTo = function(operatorId, trade, toStatus, comment, callback) {
+};
+
 
 ### NotificationService TBD
 

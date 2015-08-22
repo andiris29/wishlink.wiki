@@ -199,7 +199,7 @@
 * item/* [validateLogin]
 /**
  * @method post
- * @param {string} req._id 除了 item/create
+ * @param {db.item._id} req._id 除了 item/create
  * @return {db.item} res.data.item
  */
 
@@ -234,6 +234,12 @@
  */
 ```
 
+* itemFeeding/* [paging]
+/**
+ * @method get
+ * @return {db.item[]} res.data.items
+ */
+
 * itemFeeding/recommendation
 ```javascript
 /**
@@ -244,7 +250,7 @@
 * itemFeeding/favorite
 ```javascript
 /**
- * TBD
+ * 查询当前用户收藏的 item
  */
 ```
 
@@ -252,14 +258,14 @@
 * trade/* [validateLogin]
 /**
  * @method post
- * @param {string} req._id 除了 trade/create
+ * @param {db.trade._id} req._id 除了 trade/create
  * @return {db.trade} res.data.trade
  */
 
 * trade/create
 ```javascript
 /**
- * 创建 db.trade
+ * 创建 db.trade，status 为 0
  *
  * @param {string} req.itemRef
  * @param {int} req.quantity
@@ -269,56 +275,66 @@
 * trade/prepay
 ```javascript
 /**
- * TBD
+ * 调用 PaymentService.getPrepayId 更新交易
  */
 ```
 
 * trade/payCallback
 ```javascript
 /**
- * TBD
+ * 更新 trade 的支付宝／微信支付信息，
+ * 如果对应 item.status 为审核中，则新状态为 审核中
+ * 如果对应 item.status 为审核通过，则新状态为 审核通过
+ * 如果对应 item.status 为审核失败，则新状态为 审核失败
+ * 调用 TradeService.statusTo 更新交易状态
  */
 ```
 
 * trade/postpay
 ```javascript
 /**
- * TBD
+ * 调用 PaymentService.syncStatus 更新交易
  */
 ```
 
 * trade/cancel
 ```javascript
 /**
- * TBD
+ * 如果当前 trade.assigneeRef 为空，则新状态为 已撤单
+ * 如果对应 trade.assigneeRef 不为空，则新状态为 请求撤单中
+ * 调用 TradeService.statusTo 更新交易状态
  */
 ```
 
 * trade/assignToMe
 ```javascript
 /**
- * TBD
+ * 更新 trade.assigneeRef
+ * 调用 TradeService.statusTo 更新交易状态
  */
 ```
 
 * trade/unassign
 ```javascript
 /**
- * TBD
+ * 更新 trade.assigneeRef
+ * 调用 TradeService.statusTo 更新交易状态
  */
 ```
 
 * trade/deliver
 ```javascript
 /**
- * TBD
+ * 更新 trade.delivery.*
+ * 调用 TradeService.statusTo 更新交易状态
+ * 调用 PaymentService.reverseSyncDelivery 更新交易
  */
 ```
 
 * trade/receipt
 ```javascript
 /**
- * TBD
+ * 调用 TradeService.statusTo 更新交易状态
  */
 ```
 
@@ -336,24 +352,32 @@
  */
 ```
 
-* tradeFeeding/asSeller
+* tradeFeeding/* [paging]
+/**
+ * @method get
+ * @return {db.trade[]} res.data.trades
+ */
+
+* tradeFeeding/asSeller [validateLogin]
 ```javascript
 /**
- * TBD
+ * 查询 assigneeRef 为当前登录用户的交易
  */
 ```
 
-* tradeFeeding/asBuyer
+* tradeFeeding/asBuyer [validateLogin]
 ```javascript
 /**
- * TBD
+ * 查询 ownerRef 为当前登录用户的交易
  */
 ```
 
 * tradeFeeding/byItem
 ```javascript
 /**
- * TBD
+ * 查询该商品对应的交易
+ *
+ * @param {db.item._id} req._id
  */
 ```
 
