@@ -198,11 +198,13 @@
 
 ### 商品
 * item/* [validateLogin]
+```javascript
 /**
  * @method post
  * @param {db.item._id} req._id 除了 item/create
  * @return {db.item} res.data.item
  */
+```
 
 * item/create
 ```javascript
@@ -250,11 +252,13 @@
 ```
 
 * itemFeeding/* [paging]
+```javascript
 /**
  * @method get
  * @return {db.item[]} res.data.items
  * @return {boolean} res.data.items[].__context.favoritedByCurrentUser
  */
+```
 
 * itemFeeding/recommendation
 ```javascript
@@ -272,11 +276,13 @@
 
 ### 交易
 * trade/* [validateLogin]
+```javascript
 /**
  * @method post
  * @param {db.trade._id} req._id 除了 trade/create
  * @return {db.trade} res.data.trade
  */
+```
 
 * trade/create
 ```javascript
@@ -369,10 +375,12 @@
 ```
 
 * tradeFeeding/* [paging]
+```javascript
 /**
  * @method get
  * @return {db.trade[]} res.data.trades
  */
+```
 
 * tradeFeeding/asSeller [validateLogin]
 ```javascript
