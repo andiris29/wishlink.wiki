@@ -8,6 +8,7 @@
  * @return {object} res.metadata
  * @return {string} res.metadata.err
  * @return {string} res.metadata.err.code
+ * 		ERR_UNKOWN
  * @return {string} res.metadata.err.message
  * @return {object} res.data
  */
@@ -234,10 +235,25 @@
  */
 ```
 
+* item/favorite
+```javascript
+/**
+ * 创建 db.rUserFavoriteItem
+ */
+```
+
+* item/unfavorite
+```javascript
+/**
+ * 删除 db.rUserFavoriteItem
+ */
+```
+
 * itemFeeding/* [paging]
 /**
  * @method get
  * @return {db.item[]} res.data.items
+ * @return {boolean} res.data.items[].__context.favoritedByCurrentUser
  */
 
 * itemFeeding/recommendation
@@ -385,21 +401,22 @@
 * maintenance/rebuildCountries
 ```javascript
 /**
- * TBD
+ * 清空 db.words 中 type 为国家的数据
+ * 遍历 db.items，调用 SearchBuildService.rebuildCountry
  */
 ```
 
 * maintenance/rebuildBrands
 ```javascript
 /**
- * TBD
+ * 参考 maintenance/rebuildCountries
  */
 ```
 
 * maintenance/rebuildCategories
 ```javascript
 /**
- * TBD
+ * 参考 maintenance/rebuildCountries
  */
 ```
 

@@ -56,6 +56,12 @@
   * [admin]
 * item/disapprove
   * [admin]
+* item/favorite
+  * T02-SearchResult 点击五角星
+  * T06-Item 点击五角星
+* item/unfavorite
+  * T02-SearchResult 点击五角星
+  * T06-Item 点击五角星
 
 * itemFeeding/recommendation
   * U02-User_recommend 初始化
