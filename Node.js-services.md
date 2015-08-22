@@ -333,6 +333,7 @@ PaymentService.pay = function(trade, callback) {
 ```
 
 ### TradeService
+```javascript
 /**
  * 支付，将钱从平台账户转至卖家账户。不会修改交易本身
  * 
@@ -349,7 +350,7 @@ PaymentService.pay = function(trade, callback) {
  */
 TradeService.statusTo = function(operatorId, trade, toStatus, comment, callback) {
 };
-
+```
 
 ### NotificationService TBD
 
