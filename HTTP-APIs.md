@@ -443,6 +443,13 @@
  */
 ```
 
+* trade/read
+```javascript
+/**
+ * 更新 tradeTrace.read 时间
+ */
+```
+
 * tradeFeeding/* [paging]
 ```javascript
 /**
@@ -455,6 +462,9 @@
 ```javascript
 /**
  * 查询 assigneeRef 为当前登录用户的交易
+ * 根据 tradeTrace.read 和 trade.update 比较结果来填充 __context.read
+ *
+ * @return {boolean} res.data.trades[].__context.read
  */
 ```
 
@@ -462,6 +472,9 @@
 ```javascript
 /**
  * 查询 ownerRef 为当前登录用户的交易
+ * 根据 tradeTrace.read 和 trade.update 比较结果来填充 __context.read
+ *
+ * @return {boolean} res.data.trades[].__context.read
  */
 ```
 

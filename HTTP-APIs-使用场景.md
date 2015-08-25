@@ -100,6 +100,9 @@
   * U02-User_buyer 投诉
 * trade/award
   * [admin]
+* trade/read
+  * U02-User_seller TBD
+  * U02-User_buyer TBD
 
 * tradeFeeding/asSeller
   * U02-User_seller 初始化
