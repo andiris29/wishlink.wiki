@@ -5,16 +5,24 @@
   * [app-ios] SignificantLocationChange
 
 ### 用户
+* user/get
+  * 打开 App
 * user/loginViaWeixin
   * U01-Login 微信登录
 * user/loginViaWeibo
   * U01-Login 微博登录
+* user/logout
+  * U03-UserSetting 登出
 * user/update
   * U03-UserSetting 编辑昵称
 * user/updatePortrait
   * U03-UserSetting 编辑头像
 * user/updateBackground
   * U03-UserSetting 编辑背景
+* user/saveReceiver
+  * U05-CreateReceiver 保存
+* user/removeReceiver
+  * U04-ReceiverList 删除
 
 ### 搜索
 * search/search

@@ -60,38 +60,107 @@
 ```
 
 ### 用户
+* user/get
+```javascript
+/**
+ * 获取当前登录用户
+ * 
+ * @method get
+ * @return {db.user} res.data.user
+ */
+```
+
 * user/loginViaWeixin
 ```javascript
 /**
- * 参考倾秀
+ * 微信登录
+ * 
+ * @method post
+ * @param {string} req.code
+ * @param {string} req.registrationId
+ * @return {db.user} res.data.user
  */
 ```
 
 * user/loginViaWeibo
 ```javascript
 /**
- * 参考倾秀
+ * 微博登录
+ *
+ * @method post
+ * @param {string} req.access_token
+ * @param {string} req.uid
+ * @param {string} req.registrationId
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/logout
+```javascript
+/**
+ * 登出
+ *
+ * @method post
+ * @param {string} req.registrationId
  */
 ```
 
 * user/update
 ```javascript
 /**
- * 参考倾秀
+ * 更新用户信息
+ *
+ * @method post
+ * @param {string} req.xxx 参考 db.user
+ * @return {db.user} res.data.user
  */
 ```
 
 * user/updatePortrait
 ```javascript
 /**
- * 参考倾秀
+ * 上传头像
+ *
+ * @method post
+ * @return {db.user} res.data.user
  */
 ```
 
 * user/updateBackground
 ```javascript
 /**
- * 参考倾秀
+ * 上传背景
+ *
+ * @method post
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/saveReceiver
+```javascript
+/**
+ * 添加／修改收货地址
+ * 
+ * @method post
+ * @param {string} [req.uuid]
+ * @param {string} req.name
+ * @param {string} req.phone
+ * @param {string} req.province
+ * @param {string} req.address
+ * @param {string} req.isDefault
+ * @return {db.user} res.data.user
+ * @return {string} res.data.uuid
+ */
+```
+
+* user/removeReceiver
+```javascript
+/**
+ * 删除收货地址
+ *
+ * @method post
+ * @param {string} req.uuid
+ * @return {db.user} res.data.user
  */
 ```
 
