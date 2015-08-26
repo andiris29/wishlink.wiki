@@ -352,7 +352,48 @@ TradeService.statusTo = function(operatorId, trade, toStatus, comment, callback)
 };
 ```
 
-### NotificationService TBD
+### NotificationService
 
 ```javascript
+/**
+ * 绑定用户与极光推送的 registrationId
+ * 
+ * @param {string} registrationId
+ * @param {db.user._id} _id
+ * @param {bind~callback} callback
+ */
+/**
+ * @callback bind~callback
+ * @param {string} err
+ * @param {db.jPushAudiences} audience
+ */
+NotificationService.bind = function(registrationId, _id, callback) {
+};
+
+/**
+ * 解除用户与极光推送的 registrationId 绑定
+ * 
+ * @param {string} registrationId
+ * @param {db.user._id} [_id]
+ * @param {unbind~callback} callback
+ */
+/**
+ * @callback unbind~callback
+ * @param {string} err
+ */
+NotificationService.unbind = function(registrationId, _id, callback) {
+};
+
+NotificationService.notifyNewRecommendation = function(_id, callback) {
+};
+```
+
+### RecommendationService
+
+```javascript
+RecommendationService.recommendInChina = function(_id, callback) {
+};
+
+RecommendationService.recommendInForeignCountry = function(_id, callback) {
+};
 ```

@@ -5,6 +5,7 @@
 * [*]
 ```javascript
 /**
+ * @param {string} req.version 版本号，无论 get 或 post 都添加在请求路径后
  * @return {object} res.metadata
  * @return {string} res.metadata.err
  * @return {string} res.metadata.err.code
@@ -50,7 +51,7 @@
  * 
  * 如果 A 查询失败，或 B 获取到新国家信息成功
  * 		更新当前 geoTrace.countryRef
- * 		如果新国家 country.iso3166 不是 CHN，调用 NotificationService.TBD
+ * 		如果新国家 country.iso3166 不是 CHN，调用 RecommendationService.recommendOversea
  * 
  * @method post
  * @param {number} req.device
@@ -64,8 +65,10 @@
 ```javascript
 /**
  * 获取当前登录用户
+ * 如果无法获取，则调用 NotificationService.unbind 解除该 registrationId 对应的所有绑定
  * 
  * @method get
+ * @param {string} req.registrationId
  * @return {db.user} res.data.user
  */
 ```
@@ -74,6 +77,7 @@
 ```javascript
 /**
  * 微信登录
+ * 调用 NotificationService.unbind 绑定该 registrationId 与当前用户
  * 
  * @method post
  * @param {string} req.code
@@ -86,6 +90,7 @@
 ```javascript
 /**
  * 微博登录
+ * 调用 NotificationService.unbind 绑定该 registrationId 与当前用户
  *
  * @method post
  * @param {string} req.access_token
@@ -98,6 +103,7 @@
 * user/logout
 ```javascript
 /**
+ * 调用 NotificationService.unbind 解除该 registrationId 与当前用户的绑定
  * 登出
  *
  * @method post
@@ -168,7 +174,7 @@
 * search/search [paging]
 ```javascript
 /**
- * 调用 SearchTrendService.queryKeywords
+ * 调用 SearchService.search
  * @method get
  * @param {string} req.keyword
  * @return {db.item[]} res.data.items
@@ -462,9 +468,8 @@
 ```javascript
 /**
  * 查询 assigneeRef 为当前登录用户的交易
- * 根据 tradeTrace.read 和 trade.update 比较结果来填充 __context.read
  *
- * @return {boolean} res.data.trades[].__context.read
+ * @param {int} req.status
  */
 ```
 
@@ -472,9 +477,8 @@
 ```javascript
 /**
  * 查询 ownerRef 为当前登录用户的交易
- * 根据 tradeTrace.read 和 trade.update 比较结果来填充 __context.read
  *
- * @return {boolean} res.data.trades[].__context.read
+ * @param {int} req.status
  */
 ```
 
