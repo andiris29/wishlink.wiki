@@ -384,7 +384,13 @@ NotificationService.bind = function(registrationId, _id, callback) {
 NotificationService.unbind = function(registrationId, _id, callback) {
 };
 
-NotificationService.notifyNewRecommendation = function(_id, callback) {
+NotificationService.dailyNotifyInChina = function(_ids, callback) {
+};
+
+NotificationService.dailyNotifyInForeignCountry = function(_ids, callback) {
+};
+
+NotificationService.notifyToForeignCountry = function(_ids, callback) {
 };
 ```
 
