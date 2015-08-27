@@ -170,6 +170,8 @@ SearchBuildService._syncWeight = function(type, words, fromWeight, toWeight) {
 ### SearchService
 ```javascript
 /**
+ * [cache]
+ * 
  * 调用分词服务获得 keyword 的分词
  * 通过全文检索查询 db.items，按 textScore 排序
  *
@@ -231,6 +233,8 @@ SearchSuggestionService.queryBrand = function(keyword, pageNo, pageSize, callbac
 
 ```javascript
 /**
+ * [cache]
+ * 
  * @param {int} pageNo
  * @param {int} pageSize
  * @param {queryXxx~callback} callback
@@ -282,6 +286,21 @@ SearchTrendService.queryBrands = function(pageNo, pageSize, callback) {
  */
 SearchTrendService.queryCategories = function(pageNo, pageSize, callback) {
 };
+```
+
+### SearchCacheService
+```javascript
+/**
+ * 为当前 api 保留缓存
+ */
+SearchCacheService.cache = function(api, args, expire) {
+}
+
+/**
+ * 获取当前 api 的缓存结果
+ */
+SearchCacheService.get = function(api, args) {
+}
 ```
 
 ### PaymentService
@@ -390,16 +409,38 @@ NotificationService.dailyNotifyInChina = function(_ids, callback) {
 NotificationService.dailyNotifyInForeignCountry = function(_ids, callback) {
 };
 
-NotificationService.notifyToForeignCountry = function(_ids, callback) {
+NotificationService.notifyGotoForeignCountry = function(_ids, callback) {
 };
 ```
 
 ### RecommendationService
 
 ```javascript
-RecommendationService.recommendInChina = function(_id, callback) {
+/**
+ * 通过 SearchTrendService.queryItems 查询热门商品
+ * 将商品插入 rUserRecommendedItem
+ *
+ * @param {db.user._id} _id
+ * @param {recommendItems~callback} callback
+ */
+/**
+ * @callback recommendItems~callback
+ * @param {string} err
+ */
+RecommendationService.recommendItems = function(_id, callback) {
 };
 
-RecommendationService.recommendInForeignCountry = function(_id, callback) {
+/**
+ * 通过 SearchService.search 查询该国家热门商品
+ * 将商品插入 rUserRecommendedItem
+ *
+ * @param {db.user._id} _id
+ * @param {recommendItemsInForeignCountry~callback} callback
+ */
+/**
+ * @callback recommendItemsInForeignCountry~callback
+ * @param {string} err
+ */
+RecommendationService.recommendItemsInForeignCountry = function(_id, callback) {
 };
 ```

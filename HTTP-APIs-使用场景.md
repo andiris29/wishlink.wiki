@@ -2,11 +2,12 @@
 
 ### 地理位置
 * geo/trace
+  * 初次打开 app
   * [app-ios] SignificantLocationChange
 
 ### 用户
 * user/get
-  * 打开 App 自动登录
+  * 打开 app 自动登录
 * user/loginViaWeixin
   * U01-Login 微信登录
 * user/loginViaWeibo
