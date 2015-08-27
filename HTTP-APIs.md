@@ -340,7 +340,7 @@
 * itemFeeding/recommendation
 ```javascript
 /**
- * TBD
+ * 查询 rUserRecommendedItem 获得推荐商品
  */
 ```
 
