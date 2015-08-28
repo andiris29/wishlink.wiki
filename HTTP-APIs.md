@@ -521,11 +521,10 @@
 ```javascript
 /**
  * @method post
- * @param {input} 需要进行分词的句子
- * @return {result} [String]
+ * @param {string} req.input 需要进行分词的句子
+ * @return {string} res.data.result
  */
 ```
-
 
 # 支付服务器 Java
 * wechat/prepay
