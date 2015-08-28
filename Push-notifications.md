@@ -14,6 +14,10 @@
 * `消息内容` TBD
 * `响应页面` U02-User_recommend
 
+### trade/*
+* extras
+  * {db.trade._id} _id
+
 ### trade/requestCancel
 * `消息内容` TBD
 * `响应页面` U02-User_seller
