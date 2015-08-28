@@ -437,14 +437,14 @@
  */
 ```
 
-* trade/submitArbitration
+* trade/complaint
 ```javascript
 /**
  * TBD
  */
 ```
 
-* trade/award
+* trade/finishComplaint
 ```javascript
 /**
  * TBD
@@ -454,7 +454,7 @@
 * trade/read
 ```javascript
 /**
- * 更新 tradeTrace.read 时间
+ * 移除相关 user.unread.tradeRefs
  */
 ```
 
