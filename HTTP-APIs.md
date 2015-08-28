@@ -520,7 +520,9 @@
 * segmentation/segment
 ```javascript
 /**
- * TBD
+ * @method post
+ * @param {input} 需要进行分词的句子
+ * @return {result} [String]
  */
 ```
 
