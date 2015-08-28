@@ -294,7 +294,7 @@
  * @param {string} req.country
  * @param {number} req.price
  * @param {string} req.spec
- * @param {string} [req.comment]
+ * @param {string} [req.notes]
  */
 ```
 
