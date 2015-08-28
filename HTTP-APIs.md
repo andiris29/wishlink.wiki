@@ -444,7 +444,7 @@
  */
 ```
 
-* trade/finishComplaint
+* trade/resolveComplaint
 ```javascript
 /**
  * TBD

@@ -404,70 +404,19 @@ NotificationService.unbind = function(registrationId, _id, callback) {
 };
 
 /**
- * 向用户推送每日热门商品
+ * 发送推送通知
+ * 
+ * @param {db.user._id[]} _ids
+ * @param {string} command
+ * @param {string} message
+ * @param {object} [extras]
+ * @param {notify~callback} callback
  */
-NotificationService.notifyInChinaDaily = function(_ids, callback) {
-};
-
 /**
- * 向海外用户推送每日热门商品
+ * @callback notify~callback
+ * @param {string} err
  */
-NotificationService.notifyInForeignCountryDaily = function(_ids, callback) {
-};
-
-/**
- * 向海外用户推送今日热门商品
- */
-NotificationService.notifyGotoForeignCountry = function(_ids, callback) {
-};
-
-/**
- * 交易被在已接单状态时，买家请求撤单
- * 向卖家推送
- */
-NotificationService.notifyTradeRequestCancel = function(_id, callback) {
-};
-
-/**
- * 交易被接单以后
- * 向买家推送
- */
-NotificationService.notifyTradeAssigned = function(_id, callback) {
-};
-
-/**
- * 交易被取消接单以后
- * 向买家推送
- */
-NotificationService.notifyTradeUnassigned = function(_id, callback) {
-};
-
-/**
- * 卖家发货以后
- * 向买家推送
- */
-NotificationService.notifyTradeDelivered = function(_id, callback) {
-};
-
-/**
- * 交易被确认收货
- * 向卖家推送
- */
-NotificationService.notifyTradeReceipted = function(_id, callback) {
-};
-
-/**
- * 交易被投诉
- * 向买卖双方中被投诉一方推送
- */
-NotificationService.notifyTradeComplaint = function(_id, callback) {
-};
-
-/**
- * 交易投诉处理完成
- * 向买卖双方推送
- */
-NotificationService.notifyTradeFinishComplaint = function(_id, callback) {
+NotificationService.notify = function(_ids, command, message, extras, callback) {
 };
 ```
 
