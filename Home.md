@@ -13,11 +13,11 @@
 ### 后端
 * [Node.js 服务](./Node.js-services)
 * [Node.js 计划任务](./Node.js-scheduled)
-* `数据库设计` [jianguoyun]/design/db.xml
+* `数据库` [jianguoyun]/design/db.xml
 
 ### 前端 App
-* `页面迁移图` [jianguoyun]/design/paging.xml
 * [iOS & Android](./iOS-&-Android)
+* `页面迁移图` [jianguoyun]/design/paging.xml
 * `页面` [jianguoyun]/ux-design/*
 * `页面切图` [jianguoyun]/ux-design-slicing/*
 * `页面草稿` [jianguoyun]/ux-design-draft/*
