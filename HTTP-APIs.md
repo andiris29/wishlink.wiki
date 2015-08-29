@@ -50,10 +50,10 @@
  * B，调用 GeoService.differentCountries 获取新国家信息
  * 
  * 如果 A 查询失败，或 B 获取到新国家信息成功
- * 		更新当前 geoTrace.countryRef 以及 user.countryRef
- * 		如果新国家 country.iso3166 不是 CHN，
- *         调用 RecommendationService.recommendInForeignCountry 
- *         以及 NotificationService.notifyGotoForeignCountry
+ * 	  更新当前 geoTrace.countryRef 以及 user.countryRef
+ * 	  如果新国家 country.iso3166 不是 CHN，
+ *      调用 RecommendationService.recommendInForeignCountry 
+ *      以及 NotificationService.notifyGotoForeignCountry
  * 
  * @method post
  * @param {number} req.device
@@ -119,12 +119,13 @@
  * 更新用户信息
  *
  * @method post
- * @param {string} req.xxx 参考 db.user
+ * @param {string} [req.nickname]
+ * @param {string} [req.alipay.id]
  * @return {db.user} res.data.user
  */
 ```
 
-* user/updatePortrait
+* user/updatePortrait [upload]
 ```javascript
 /**
  * 上传头像
@@ -134,7 +135,7 @@
  */
 ```
 
-* user/updateBackground
+* user/updateBackground [upload]
 ```javascript
 /**
  * 上传背景
@@ -392,10 +393,12 @@
 ```javascript
 /**
  * 更新 trade 的支付宝／微信支付信息，
- * 如果对应 item.status 为审核中，则新状态为 审核中
- * 如果对应 item.status 为审核通过，则新状态为 审核通过
- * 如果对应 item.status 为审核失败，则新状态为 审核失败
+ *   如果对应 item.status 为审核中，则新状态为 审核中
+ *   如果对应 item.status 为审核通过，则新状态为 审核通过
+ *   如果对应 item.status 为审核失败，则新状态为 审核失败
  * 调用 TradeService.statusTo 更新交易状态
+ * 如果是支付宝交易，且 ownerRef.alipay.id 为空，则将 trade.pay.alipay.buyer_id 复制到 ownerRef.alipay.id
+ * 
  */
 ```
 

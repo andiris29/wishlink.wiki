@@ -354,9 +354,9 @@ PaymentService.pay = function(trade, callback) {
 ### TradeService
 ```javascript
 /**
- * 支付，将钱从平台账户转至卖家账户。不会修改交易本身
+ * 更新交易状态，并加入一条 statusLog
  * 
- * @param {db.user._id} operatorId
+ * @param {db.user._id} userRef
  * @param {db.trade} trade
  * @param {int} toStatus
  * @param {string} comment
@@ -367,7 +367,7 @@ PaymentService.pay = function(trade, callback) {
  * @param {string} err
  * @param {db.trade} trade
  */
-TradeService.statusTo = function(operatorId, trade, toStatus, comment, callback) {
+TradeService.statusTo = function(userRef, trade, toStatus, comment, callback) {
 };
 ```
 

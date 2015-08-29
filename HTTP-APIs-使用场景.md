@@ -16,6 +16,7 @@
   * U03-UserSetting 登出
 * user/update
   * U03-UserSetting 编辑昵称
+  * U03-UserSetting 编辑支付宝账户
 * user/updatePortrait
   * U03-UserSetting 编辑头像
 * user/updateBackground
@@ -98,10 +99,10 @@
   * T07-Deliver 发货
 * trade/receipt
   * U02-User_buyer 确认收货
-* trade/submitArbitration
+* trade/complaint
   * U02-User_seller 投诉
   * U02-User_buyer 投诉
-* trade/award
+* trade/resolveComplaint
   * [admin]
 * trade/markTransfered
   * [admin]
