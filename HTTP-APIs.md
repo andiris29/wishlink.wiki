@@ -283,7 +283,7 @@
  */
 ```
 
-* item/create
+* item/create [upload]
 ```javascript
 /**
  * 保存上传的 1-4 张图片，保存原图以及压缩图 _640 _320 _160，并传输图片到 CDN 服务器
@@ -427,6 +427,9 @@
  * 更新 trade.delivery.*
  * 调用 TradeService.statusTo 更新交易状态
  * 调用 PaymentService.reverseSyncDelivery 更新交易
+ *
+ * @param {string} req.company
+ * @param {string} req.trackingId
  */
 ```
 
@@ -437,17 +440,38 @@
  */
 ```
 
-* trade/complaint
+* trade/complaint [upload]
 ```javascript
 /**
- * TBD
+ * 保存上传的投诉图片
+ * 往 trade.complaints 中添加一个元素
+ * 调用 TradeService.statusTo 更新交易状态
+ * 
+ * @param {string} req.problem
  */
 ```
 
 * trade/resolveComplaint
 ```javascript
 /**
- * TBD
+ * 更新 trade.complaints[]
+ * trade.complaints[].staffRef 为当前登录用户
+ * 调用 TradeService.statusTo 更新交易状态
+ * 
+ * @param {string} req.index
+ * @param {string} req.notes
+ */
+```
+
+* trade/markTransfered
+```javascript
+/**
+ * 更新 trade.transfer
+ * 调用 TradeService.statusTo 更新交易状态
+ *
+ * @param {string} direction 枚举 "buyer", "seller"
+ * @param {string} [req.weixin.transaction_id]
+ * @param {string} [req.alipay.trade_no]
  */
 ```
 
@@ -471,7 +495,7 @@
 /**
  * 查询 assigneeRef 为当前登录用户的交易
  *
- * @param {int} req.status
+ * @param {int[]} req.statuses
  */
 ```
 
@@ -480,7 +504,7 @@
 /**
  * 查询 ownerRef 为当前登录用户的交易
  *
- * @param {int} req.status
+ * @param {int[]} req.statuses
  */
 ```
 
