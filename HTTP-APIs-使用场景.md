@@ -71,6 +71,8 @@
 * item/unfavorite
   * T02-SearchResult 点击五角星
   * T06-Item 点击五角星
+* item/updateCategory
+  * [admin]
 
 * itemFeeding/recommendation
   * U02-User_recommend 初始化
@@ -100,6 +102,8 @@
   * U02-User_seller 投诉
   * U02-User_buyer 投诉
 * trade/award
+  * [admin]
+* trade/markTransfered
   * [admin]
 * trade/read
   * U02-User_seller TBD

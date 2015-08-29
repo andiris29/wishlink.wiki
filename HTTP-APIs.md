@@ -328,6 +328,16 @@
  */
 ```
 
+* item/updateCategory
+```javascript
+/**
+ * 更新 item.category
+ * 调用 SearchBuildService.rebuildCategory
+ *
+ * @param {db.category._id} _id
+ */
+```
+
 * itemFeeding/* [paging]
 ```javascript
 /**
