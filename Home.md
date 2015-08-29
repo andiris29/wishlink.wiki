@@ -6,7 +6,6 @@
 
 ### 接口／协议
 * [HTTP-APIs](./HTTP-APIs)
-* [HTTP-APIs-使用场景](./HTTP-APIs-使用场景)
 * [推送通知](./Push-notifications)
 * [Codes](./Codes)
 * `交易状态图` [jianguoyun]/design/trade-status.xml
@@ -18,9 +17,13 @@
 
 ### 前端 App
 * `页面迁移图` [jianguoyun]/design/paging.xml
+* [iOS & Android](./iOS-&-Android)
 * `页面` [jianguoyun]/ux-design/*
 * `页面切图` [jianguoyun]/ux-design-slicing/*
 * `页面草稿` [jianguoyun]/ux-design-draft/*
+
+### 管理端
+* [Admin](./Admin)
 
 ### 开发环境
 * [开发环境](./Dev-environment)
