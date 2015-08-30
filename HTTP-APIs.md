@@ -102,7 +102,7 @@
  */
 ```
 
-* user/logout
+* user/logout [validateLogin]
 ```javascript
 /**
  * 调用 NotificationService.unbind 解除该 registrationId 与当前用户的绑定
@@ -113,7 +113,7 @@
  */
 ```
 
-* user/update
+* user/update [validateLogin]
 ```javascript
 /**
  * 更新用户信息
@@ -125,7 +125,7 @@
  */
 ```
 
-* user/updatePortrait [upload]
+* user/updatePortrait [validateLogin][upload]
 ```javascript
 /**
  * 上传头像
@@ -135,7 +135,7 @@
  */
 ```
 
-* user/updateBackground [upload]
+* user/updateBackground [validateLogin][upload]
 ```javascript
 /**
  * 上传背景
@@ -145,7 +145,7 @@
  */
 ```
 
-* user/saveReceiver
+* user/saveReceiver [validateLogin]
 ```javascript
 /**
  * 添加／修改收货地址
@@ -162,7 +162,7 @@
  */
 ```
 
-* user/removeReceiver
+* user/removeReceiver [validateLogin]
 ```javascript
 /**
  * 删除收货地址
