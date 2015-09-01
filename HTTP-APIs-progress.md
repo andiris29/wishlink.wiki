@@ -1,4 +1,4 @@
- | Status | Plan
+ | Status | Target
 ---|---|---
 user/updatePortrait | open | 9/2/15
 user/updateBackground | open | 9/2/15
