@@ -1,11 +1,11 @@
-# Nginx Restart
+# Nginx Start/Stop
 
 ```shell
-> sudo services nginx restart
+> sudo services nginx start/stop/restart
 ```
 
-# Mongodb Restart
+# Mongodb Start/Stop
 
 ```shell
-> sudo services mongondb restart
+> sudo services mongondb start/stop/restart
 ```
