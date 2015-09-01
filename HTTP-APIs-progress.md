@@ -1,48 +1,48 @@
- | Status | Target
----|---|---
-user/updatePortrait | open | 9/2/15
-user/updateBackground | open | 9/2/15
-user/update | open | 9/2/15
-user/saveReceiver | open | 9/2/15
-user/removeReceiver | open | 9/2/15
-user/logout | open | 9/2/15
-user/loginViaWeixin | open | 9/2/15
-user/loginViaWeibo | open | 9/2/15
-user/get | open | 9/2/15
-trend/keywords | open | 9/2/15
-trend/country | open | 9/2/15
-trend/category | open | 9/2/15
-trend/brand | open | 9/2/15
-tradeFeeding/byItem | open | 9/2/15
-tradeFeeding/asSeller | open | 9/2/15
-tradeFeeding/asBuyer | open | 9/2/15
-trade/unassign | open | 9/2/15
-trade/resolveComplaint | open | 9/2/15
-trade/receipt | open | 9/2/15
-trade/read | open | 9/2/15
-trade/prepay | open | 9/2/15
-trade/postpay | open | 9/2/15
-trade/markTransfered | open | 9/2/15
-trade/deliver | open | 9/2/15
-trade/create | open | 9/2/15
-trade/complaint | open | 9/2/15
-trade/cancel | open | 9/2/15
-trade/assignToMe | open | 9/2/15
-suggestion/name | open | 9/2/15
-suggestion/country | open | 9/2/15
-suggestion/brand | open | 9/2/15
-suggestion/any | open | 9/2/15
-search/search | open | 9/2/15
-report/numTrades | open | 9/2/15
-maintenance/rebuildCountries | open | 9/2/15
-maintenance/rebuildCategories | open | 9/2/15
-maintenance/rebuildBrands | open | 9/2/15
-itemFeeding/recommendation | open | 9/2/15
-itemFeeding/favorite | open | 9/2/15
-item/updateCategory | open | 9/2/15
-item/unfavorite | open | 9/2/15
-item/publish | open | 9/2/15
-item/favorite | open | 9/2/15
-item/disapprove | open | 9/2/15
-item/approve | open | 9/2/15
-geo/trace | open | 9/2/15
+ | Status | Target | Owner
+---|---|---|---
+user/updatePortrait | open | 9/2/15(ph) | owner(ph)
+user/updateBackground | open | 9/2/15(ph) | owner(ph)
+user/update | open | 9/2/15(ph) | owner(ph)
+user/saveReceiver | open | 9/2/15(ph) | owner(ph)
+user/removeReceiver | open | 9/2/15(ph) | owner(ph)
+user/logout | open | 9/2/15(ph) | owner(ph)
+user/loginViaWeixin | open | 9/2/15(ph) | owner(ph)
+user/loginViaWeibo | open | 9/2/15(ph) | owner(ph)
+user/get | open | 9/2/15(ph) | owner(ph)
+trend/keywords | open | 9/2/15(ph) | owner(ph)
+trend/country | open | 9/2/15(ph) | owner(ph)
+trend/category | open | 9/2/15(ph) | owner(ph)
+trend/brand | open | 9/2/15(ph) | owner(ph)
+tradeFeeding/byItem | open | 9/2/15(ph) | owner(ph)
+tradeFeeding/asSeller | open | 9/2/15(ph) | owner(ph)
+tradeFeeding/asBuyer | open | 9/2/15(ph) | owner(ph)
+trade/unassign | open | 9/2/15(ph) | owner(ph)
+trade/resolveComplaint | open | 9/2/15(ph) | owner(ph)
+trade/receipt | open | 9/2/15(ph) | owner(ph)
+trade/read | open | 9/2/15(ph) | owner(ph)
+trade/prepay | open | 9/2/15(ph) | owner(ph)
+trade/postpay | open | 9/2/15(ph) | owner(ph)
+trade/markTransfered | open | 9/2/15(ph) | owner(ph)
+trade/deliver | open | 9/2/15(ph) | owner(ph)
+trade/create | open | 9/2/15(ph) | owner(ph)
+trade/complaint | open | 9/2/15(ph) | owner(ph)
+trade/cancel | open | 9/2/15(ph) | owner(ph)
+trade/assignToMe | open | 9/2/15(ph) | owner(ph)
+suggestion/name | open | 9/2/15(ph) | owner(ph)
+suggestion/country | open | 9/2/15(ph) | owner(ph)
+suggestion/brand | open | 9/2/15(ph) | owner(ph)
+suggestion/any | open | 9/2/15(ph) | owner(ph)
+search/search | open | 9/2/15(ph) | owner(ph)
+report/numTrades | open | 9/2/15(ph) | owner(ph)
+maintenance/rebuildCountries | open | 9/2/15(ph) | owner(ph)
+maintenance/rebuildCategories | open | 9/2/15(ph) | owner(ph)
+maintenance/rebuildBrands | open | 9/2/15(ph) | owner(ph)
+itemFeeding/recommendation | open | 9/2/15(ph) | owner(ph)
+itemFeeding/favorite | open | 9/2/15(ph) | owner(ph)
+item/updateCategory | open | 9/2/15(ph) | owner(ph)
+item/unfavorite | open | 9/2/15(ph) | owner(ph)
+item/publish | open | 9/2/15(ph) | owner(ph)
+item/favorite | open | 9/2/15(ph) | owner(ph)
+item/disapprove | open | 9/2/15(ph) | owner(ph)
+item/approve | open | 9/2/15(ph) | owner(ph)
+geo/trace | open | 9/2/15(ph) | owner(ph)
