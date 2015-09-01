@@ -98,8 +98,6 @@ SearchBuildService.rebuildBrand = function(item, callback) {
 };
 
 /**
- * 查询 db.categories 以获得 category，
- * 		如果查询失败则创建一个新的 category
  * 查询每一级 category.parentRef
  * 保存 item.categoryRef, 并将 category.name 以及所有 parentRef.name 保存为 item.categoryWords
  * 通过 _syncWords 将分词结果同步到 db.words

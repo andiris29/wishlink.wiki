@@ -335,7 +335,7 @@
  * 更新 item.category
  * 调用 SearchBuildService.rebuildCategory
  *
- * @param {db.category._id} _id
+ * @param {db.category._id} _categoryId
  */
 ```
 
