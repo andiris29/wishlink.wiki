@@ -60,7 +60,7 @@ SearchBuildService.enableSearch = function(item, callback) {
 };
 
 /**
- * 调用分词服务获得 item.name 的分词，保存到 item.nameWords
+ * 调用分词服务 segmentation/segment 获得 item.name 的分词，保存到 item.nameWords
  * 通过 _syncWords 将分词结果同步到 db.words
  * 
  * @param {db.item} item
@@ -308,18 +308,21 @@ SearchCacheService.get = function(api, args) {
 ```javascript
 /** 
  * 参考倾秀
+ * 调用支付服务 wechat/prepay
  */
 PaymentService.getPrepayId = function(trade, callback) {
 };
 
 /** 
  * 参考倾秀
+ * 调用支付服务 wechat/queryOrder
  */
 PaymentService.syncStatus = function(trade, callback) {
 };
 
 /** 
  * 参考倾秀
+ * 调用支付服务 wechat/deliverNotify
  */
 PaymentService.reverseSyncDelivery = function(trade, callback) {
 };
