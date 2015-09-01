@@ -40,7 +40,6 @@
 * `保存` user/saveReceiver
 
 ### T01-Search
-* `输入关键字` suggestion/any
 * `初始化` trend/keywords
 * `每隔6秒` trend/keywords
 * `初始化` report/numTrades
@@ -49,11 +48,9 @@
 ### T02-SearchResult
 * `初始化` search/search
 * `搜索` search/search
-* `输入关键字` suggestion/any
 * `点击五角星` item/favorite,` item/unfavorite
 
 ### T03-SearchHelper
-* `输入关键字` suggestion/any
 * `初始化` trend/country
 * `初始化` trend/brand
 * `初始化` trend/category
@@ -77,3 +74,12 @@
 
 ### T07-Deliver
 * `发货` trade/deliver
+
+### T08-CreateComplaint
+* `提交` trade/complaint
+
+### T11-SearchSuggestion
+* `输入关键字` suggestion/any
+
+##### T11-SearchSuggestion-empty
+* `输入关键字` suggestion/TBD
