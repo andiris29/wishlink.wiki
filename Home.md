@@ -28,7 +28,7 @@
 ### 开发环境
 * [开发环境](./Dev-environment)
 * [部署指令](./Server-Maintenance)
-* [第三方账号](./第三方账号)
+* [相关账号 & 秘钥](./Dev-keys)
 
 ### 前期调研
 * [地理位置](./Investigate-Geo-location)
