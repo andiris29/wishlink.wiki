@@ -12,11 +12,11 @@
   * 版本：0.12.7
 
 * 分词服务：Python
-  * 地址：TBD
+  * 地址：121.41.162.102:30003
   * 版本：
-    * Python 3.4.3
-    * Django 1.8.4  https://github.com/django/django/tree/1.8.4
-    * 结巴分词jieba 0.37 https://pypi.python.org/pypi/jieba/
+	* Python 3.4.3
+	* Django 1.8.4  https://github.com/django/django/tree/1.8.4
+	* 结巴分词jieba 0.37 https://pypi.python.org/pypi/jieba/
 
 * 支付服务：Tomcat/Java
   * alipay callback：http://121.41.162.102/wishlink-payment/alipay/callback
