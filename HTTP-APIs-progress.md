@@ -1,18 +1,18 @@
  | Status | Target | Owner
 ---|---|---|---
-user/updatePortrait | waiting deploy | 9/2/15(ph) | qu.s
-user/updateBackground | waiting deploy | 9/2/15(ph) | qu.s
-user/update | waiting deploy | 9/2/15(ph) | qu.s
-user/saveReceiver | waiting deploy | 9/2/15(ph) | qu.s
-user/removeReceiver | waiting deploy | 9/2/15(ph) | qu.s
-user/logout | waiting deploy | 9/2/15(ph) | qu.s
-user/loginViaWeixin | waiting deploy | 9/2/15(ph) | qu.s
-user/loginViaWeibo | waiting deploy | 9/2/15(ph) | qu.s
-user/get | waiting deploy | 9/2/15(ph) | qu.s
-trend/keywords | open | 9/4/15 | wxy
-trend/country | open | 9/4/15 | wxy
-trend/category | open | 9/4/15) | wxy
-trend/brand | open | 9/4/15 | wxy
+user/updatePortrait | deployed | 9/2/15(ph) | qu.s
+user/updateBackground | deployed | 9/2/15(ph) | qu.s
+user/update | deployed | 9/2/15(ph) | qu.s
+user/saveReceiver | deployed | 9/2/15(ph) | qu.s
+user/removeReceiver | deployed | 9/2/15(ph) | qu.s
+user/logout | deployed | 9/2/15(ph) | qu.s
+user/loginViaWeixin | deployed | 9/2/15(ph) | qu.s
+user/loginViaWeibo | deployed | 9/2/15(ph) | qu.s
+user/get | deployed | 9/2/15(ph) | qu.s
+trend/keywords | deployed | 9/4/15 | wxy
+trend/country | deployed | 9/4/15 | wxy
+trend/category | deployed | 9/4/15) | wxy
+trend/brand | deployed | 9/4/15 | wxy
 tradeFeeding/byItem | open | 9/13/15(ph) | qu.s
 tradeFeeding/asSeller | open | 9/13/15(ph) | qu.s
 tradeFeeding/asBuyer | open | 9/13/15(ph) | qu.s
