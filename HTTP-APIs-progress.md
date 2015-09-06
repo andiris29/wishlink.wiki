@@ -28,15 +28,15 @@ trade/create | open | 9/13/15(ph) | qu.s
 trade/complaint | open | 9/13/15(ph) | qu.s
 trade/cancel | open | 9/13/15(ph) | qu.s
 trade/assignToMe | open | 9/13/15(ph) | qu.s
-suggestion/name | open | 9/2/15(ph) | wxy
-suggestion/country | open | 9/2/15(ph) | wxy
-suggestion/brand | open | 9/2/15(ph) | wxy
-suggestion/any | open | 9/2/15(ph) | wxy
-search/search | open | 9/6/15 | wxy
+suggestion/name | wait for deploy | 9/2/15(ph) | wxy
+suggestion/country | wait for deploy | 9/2/15(ph) | wxy
+suggestion/brand | wait for deploy | 9/2/15(ph) | wxy
+suggestion/any | wait for deploy | 9/2/15(ph) | wxy
+search/search | open | 9/7/15 | wxy
 report/numTrades | open | 9/6/15(ph) | qu.s
-maintenance/rebuildCountries | open | 9/3/15 | wxy
-maintenance/rebuildCategories | open | 9/6/15 | wxy
-maintenance/rebuildBrands | open | 9/3/15 | wxy
+maintenance/rebuildCountries | open | 9/8/15 | wxy
+maintenance/rebuildCategories | open | 9/8/15 | wxy
+maintenance/rebuildBrands | open | 9/8/15 | wxy
 itemFeeding/recommendation | open | 9/6/15(ph) | qu.s
 itemFeeding/favorite | open | 9/6/15(ph) | qu.s
 item/updateCategory | open | 9/6/15(ph) | qu.s
