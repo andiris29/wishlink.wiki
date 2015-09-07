@@ -13,9 +13,9 @@ trend/keywords | deployed | 9/4/15 | wxy
 trend/country | deployed | 9/4/15 | wxy
 trend/category | deployed | 9/4/15) | wxy
 trend/brand | deployed | 9/4/15 | wxy
-tradeFeeding/byItem | open | 9/13/15(ph) | qu.s
-tradeFeeding/asSeller | open | 9/13/15(ph) | qu.s
-tradeFeeding/asBuyer | open | 9/13/15(ph) | qu.s
+tradeFeeding/byItem | waiting deploy | 9/13/15(ph) | qu.s
+tradeFeeding/asSeller | waiting deploy | 9/13/15(ph) | qu.s
+tradeFeeding/asBuyer | waiting deploy | 9/13/15(ph) | qu.s
 trade/unassign | open | 9/13/15(ph) | qu.s
 trade/resolveComplaint | open | 9/13/15(ph) | qu.s
 trade/receipt | open | 9/13/15(ph) | qu.s
