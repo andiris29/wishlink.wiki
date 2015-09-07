@@ -39,10 +39,10 @@ maintenance/rebuildCategories | open | 9/8/15 | wxy
 maintenance/rebuildBrands | open | 9/8/15 | wxy
 itemFeeding/recommendation | open | 9/6/15(ph) | qu.s
 itemFeeding/favorite | open | 9/6/15(ph) | qu.s
-item/updateCategory | deployed | 9/6/15(ph) | qu.s
-item/unfavorite | deployed | 9/6/15(ph) | qu.s
-item/publish | deployed | 9/6/15(ph) | qu.s
-item/favorite | deployed | 9/6/15(ph) | qu.s
-item/disapprove | deployed | 9/6/15(ph) | qu.s
+item/create | deployed | 9/6/15(ph) | qu.s
 item/approve | deployed | 9/6/15(ph) | qu.s
+item/disapprove | deployed | 9/6/15(ph) | qu.s
+item/favorite | deployed | 9/6/15(ph) | qu.s
+item/unfavorite | deployed | 9/6/15(ph) | qu.s
+item/updateCategory | deployed | 9/6/15(ph) | qu.s
 geo/trace | open | 9/20/15(ph) | qu.s
