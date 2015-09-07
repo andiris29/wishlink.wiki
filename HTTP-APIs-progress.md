@@ -28,10 +28,10 @@ trade/create | open | 9/13/15(ph) | qu.s
 trade/complaint | open | 9/13/15(ph) | qu.s
 trade/cancel | open | 9/13/15(ph) | qu.s
 trade/assignToMe | open | 9/13/15(ph) | qu.s
-suggestion/name | wait for deploy | 9/2/15(ph) | wxy
-suggestion/country | wait for deploy | 9/2/15(ph) | wxy
-suggestion/brand | wait for deploy | 9/2/15(ph) | wxy
-suggestion/any | wait for deploy | 9/2/15(ph) | wxy
+suggestion/name | deployed | 9/2/15(ph) | wxy
+suggestion/country | deployed | 9/2/15(ph) | wxy
+suggestion/brand | deployed | 9/2/15(ph) | wxy
+suggestion/any | deployed | 9/2/15(ph) | wxy
 search/search | open | 9/7/15 | wxy
 report/numTrades | open | 9/6/15(ph) | qu.s
 maintenance/rebuildCountries | open | 9/8/15 | wxy
