@@ -557,9 +557,9 @@
 * segmentation/segment
 ```javascript
 /**
- * @method post
+ * @method get
  * @param {string} req.input 需要进行分词的句子
- * @return {string} res.data.result
+ * @return {string} res.result
  */
 ```
 
