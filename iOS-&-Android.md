@@ -63,6 +63,7 @@
 * `发布` trade/create
 
 ### T05-Pay
+* `支付` trade/updateReceiver
 * `支付` trade/prepay
 * `支付` trade/postpay
 
@@ -70,7 +71,8 @@
 * `初始化` tradeFeeding/byItem
 * `选择城市` tradeFeeding/byItem
 * `抢单` trade/assignToMe
-* `点击五角星` item/favorite,` item/unfavorite
+* `跟单` trade/create
+* `点击五角星` item/favorite, item/unfavorite
 
 ### T07-Deliver
 * `发货` trade/deliver

@@ -382,6 +382,18 @@
  */
 ```
 
+* trade/updateReceiver
+```javascript
+/**
+ * 保存收获地址
+ *
+ * @param {string} req.receiver.name
+ * @param {string} req.receiver.phone
+ * @param {string} req.receiver.province
+ * @param {string} req.receiver.address
+ */
+```
+
 * trade/prepay
 ```javascript
 /**
