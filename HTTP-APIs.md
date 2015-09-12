@@ -532,7 +532,7 @@
 /**
  * 查询 assigneeRef 为当前登录用户的交易
  *
- * @param {int[]} req.statuses
+ * @param {int[]} [req.statuses]
  */
 ```
 
@@ -541,7 +541,7 @@
 /**
  * 查询 ownerRef 为当前登录用户的交易
  *
- * @param {int[]} req.statuses
+ * @param {int[]} [req.statuses]
  */
 ```
 
