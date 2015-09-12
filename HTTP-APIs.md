@@ -70,7 +70,19 @@
  * 如果无法获取，则调用 NotificationService.unbind 解除该 registrationId 对应的所有绑定
  * 
  * @method get
- * @param {string} req.registrationId
+ * @param {string} [req.registrationId]
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/login
+```javascript
+/**
+ * 登录
+ * 
+ * @method post
+ * @param {string} req.nickname
+ * @param {string} req.password
  * @return {db.user} res.data.user
  */
 ```
