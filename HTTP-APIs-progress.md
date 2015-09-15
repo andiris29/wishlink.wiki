@@ -34,9 +34,9 @@ suggestion/brand | deployed | 9/2/15 | wxy
 suggestion/any | deployed | 9/2/15 | wxy
 search/search | open | 9/7/15 | wxy
 report/numTrades | open | 9/6/15(ph) | qu.s
-maintenance/rebuildCountries | open | 9/8/15 | wxy
-maintenance/rebuildCategories | open | 9/8/15 | wxy
-maintenance/rebuildBrands | open | 9/8/15 | wxy
+maintenance/rebuildCountries | waiting deploy | 9/8/15 | wxy
+maintenance/rebuildCategories | waiting deploy | 9/8/15 | wxy
+maintenance/rebuildBrands | waiting deploy | 9/8/15 | wxy
 itemFeeding/recommendation | open | 9/6/15(ph) | qu.s
 itemFeeding/favorite | open | 9/6/15(ph) | qu.s
 item/create | deployed | 9/6/15(ph) | qu.s
