@@ -7,7 +7,7 @@
 ### 微信
 
 ### 支付宝
-
+ledsed@qq.com
 ### 极光推送
 * user : `ledsed@qq.com`
 * AppKey : `aaa7055c09007bb52917e2d8`
