@@ -5,7 +5,7 @@
 * id : `ledsed@qq.com`
 
 ### 微信
-
+ledsed@qq.com
 ### 支付宝
 ledsed@qq.com
 ### 极光推送
