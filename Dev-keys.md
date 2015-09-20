@@ -24,3 +24,5 @@
 ### GoogleMap
 * id : `ledsed@qq.com`
 * 47.88.14.4
+* 临时用APPKEY=AIzaSyD2tb7tHtiji_e9-Y5_PZ4SbUS69CIDsr4
+* 使用API: https://maps.googleapis.com/maps/api/geocode/json?latlng=31.1576565,121.351368&key=AIzaSyD2tb7tHtiji_e9-Y5_PZ4SbUS69CIDsr4&result_type=country
