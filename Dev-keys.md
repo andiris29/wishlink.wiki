@@ -7,6 +7,9 @@
 ### 微信
 * id : `ledsed@qq.com`
 
+### 微信开放平台
+* id : `service@ledsed.com`
+
 ### 支付宝
 * id : `ledsed@qq.com`
 
