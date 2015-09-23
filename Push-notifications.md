@@ -31,7 +31,7 @@
 * `响应页面` U02-User_buyer
 
 ### trade/assigned
-* `消息内容` 你的心愿已经被接单了，请耐心等待
+* `消息内容` 你的心愿已经被接单了，请耐心等待哦
 * `响应页面` U02-User_buyer
 
 ### trade/unassigned
@@ -51,7 +51,7 @@
 * `响应页面` U02-User_seller
 
 ### trade/receipted
-* `消息内容` TBD
+* `消息内容` 撤单成功
 * `响应页面` U02-User_seller
 
 ### trade/complaint
