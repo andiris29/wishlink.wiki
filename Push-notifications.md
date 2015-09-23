@@ -23,11 +23,11 @@
   * {db.trade._id} _id
 
 ### trade/itemApproved
-* `消息内容` TBD
+* `消息内容` 恭喜哟！你发布的心愿审核通过了
 * `响应页面` U02-User_buyer
 
 ### trade/itemDisapproved
-* `消息内容` TBD
+* `消息内容` 你发布的心愿还需要完善，现在就去吧
 * `响应页面` U02-User_buyer
 
 ### trade/assigned
