@@ -9,6 +9,8 @@
 
 ### 微信开放平台
 * id : `service@ledsed.com`
+* AppID：`wx7d2407c862aeda7b`
+* AppSecret：`8f4bb1d0bf4d71024b9d11825e80c771`
 
 ### 支付宝
 * id : `ledsed@qq.com`
