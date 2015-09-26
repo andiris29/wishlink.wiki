@@ -51,9 +51,12 @@
  * 
  * 如果 A 查询失败，或 B 获取到新国家信息成功
  * 	  更新当前 geoTrace.countryRef 以及 user.countryRef
+ *    调用 RecommendationService.clear 
  * 	  如果新国家 country.iso3166 不是 CHN，
  *      调用 RecommendationService.recommendInForeignCountry 
  *      以及 NotificationService.notifyGotoForeignCountry
+ * 	  如果新国家是 CHN
+ * 		调用 RecommendationService.recommendItems
  * 
  * @method post
  * @param {number} req.device

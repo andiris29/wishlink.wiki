@@ -424,6 +424,21 @@ NotificationService.notify = function(_ids, command, message, extras, callback) 
 ### RecommendationService
 
 ```javascript
+
+/**
+ * 清除 rUserRecommendedItem
+ *
+ * @param {db.user._id} _id
+ * @param {clear~callback} callback
+ */
+/**
+ * @callback clear~callback
+ * @param {string} err
+ */
+RecommendationService.clear = function(_id, callback) {
+
+};
+
 /**
  * 通过 SearchTrendService.queryItems 查询热门商品
  * 将商品插入 rUserRecommendedItem
