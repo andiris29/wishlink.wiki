@@ -193,6 +193,8 @@
 ```javascript
 /**
  * 调用 SearchService.search
+ * 将 req.keyword 保存至 user.searchHistory
+ *
  * @method get
  * @param {string} req.keyword
  * @return {db.item[]} res.data.items

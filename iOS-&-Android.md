@@ -81,6 +81,7 @@
 * `提交` trade/complaint
 
 ### T11-SearchSuggestion
+* `未输入关键字` user/get
 * `输入关键字` suggestion/any
 
 ##### T11-SearchSuggestion-empty
