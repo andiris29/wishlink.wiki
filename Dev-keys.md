@@ -3,11 +3,11 @@
 
 ### 微博
 * id : `ledsed@qq.com`
+* AppId : `3764189536`
+* AppSecret：`36bdb49defb6765bce3b831c7e18fa86`
 
 ### 微信
 * id : `ledsed@qq.com`
-* AppId : `3764189536`
-* AppSecret：`36bdb49defb6765bce3b831c7e18fa86`
 
 ### 微信开放平台
 * id : `service@ledsed.com`
@@ -25,7 +25,7 @@
 ### 融云
 * id : `ledsed`
 * 开发环境
-  * AppID : `pvxdm17jxrm5r`
+  * AppKey : `pvxdm17jxrm5r`
   * AppSecret : `8w827lt8XKKG`
 * 生产环境
   * AppID : 
