@@ -24,6 +24,12 @@
 
 ### 融云
 * id : `ledsed`
+* 开发环境
+  * AppID : `pvxdm17jxrm5r`
+  * AppSecret : `8w827lt8XKKG`
+* 生产环境
+  * AppID : 
+  * AppSecret : 
 
 ### 友盟
 * id : `ledsed@qq.com`
