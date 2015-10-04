@@ -48,7 +48,7 @@
 ### T02-SearchResult
 * `初始化` search/search
 * `搜索` search/search
-* `点击五角星` item/favorite,` item/unfavorite
+* `点击五角星` item/favorite, item/unfavorite
 
 ### T03-SearchHelper
 * `初始化` trend/country
@@ -59,7 +59,7 @@
 * `输入品名` suggestion/name
 * `输入国家` suggestion/country
 * `输入品牌` suggestion/brand
-* `发布` item/publish
+* `发布` item/create
 * `发布` trade/create
 
 ### T05-Pay
@@ -81,6 +81,7 @@
 * `提交` trade/complaint
 
 ### T11-SearchSuggestion
+* `未输入关键字` user/get
 * `输入关键字` suggestion/any
 
 ##### T11-SearchSuggestion-empty
