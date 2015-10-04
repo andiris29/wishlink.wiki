@@ -32,7 +32,7 @@ suggestion/name | deployed | 9/2/15 | wxy
 suggestion/country | deployed | 9/2/15 | wxy
 suggestion/brand | deployed | 9/2/15 | wxy
 suggestion/any | deployed | 9/2/15 | wxy
-search/search | open | 9/7/15 | wxy
+search/search | wait for deploying | 9/7/15 | wxy
 report/numTrades | open | 9/6/15(ph) | qu.s
 maintenance/rebuildCountries | waiting deploy | 9/8/15 | wxy
 maintenance/rebuildCategories | waiting deploy | 9/8/15 | wxy
