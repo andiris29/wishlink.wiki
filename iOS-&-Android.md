@@ -84,5 +84,13 @@
 * `未输入关键字` user/get
 * `输入关键字` suggestion/any
 
-##### T11-SearchSuggestion-empty
-* `输入关键字` suggestion/TBD
+### T11-SearchSuggestion-name
+* `输入关键字` suggestion/name
+
+### T11-SearchSuggestion-brand
+* `未输入关键字` trend/brand
+* `输入关键字` suggestion/brand
+
+### T11-SearchSuggestion-country
+* `未输入关键字` trend/country
+* `输入关键字` suggestion/country
