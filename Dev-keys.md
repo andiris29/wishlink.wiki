@@ -6,8 +6,8 @@
 * AppId : `3764189536`
 * AppSecret：`36bdb49defb6765bce3b831c7e18fa86`
 
-### 微信
-* id : `ledsed@qq.com`
+### ~~微信~~
+* ~~id : `ledsed@qq.com`~~
 
 ### 微信开放平台
 * id : `service@ledsed.com`
