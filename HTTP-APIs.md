@@ -445,6 +445,9 @@
 * trade/prepay
 ```javascript
 /**
+ * @param {object} [req.pay.alipay]
+ * @param {object} [req.pay.weixin]
+ *
  * 调用 PaymentService.getPrepayId 更新交易
  */
 ```
