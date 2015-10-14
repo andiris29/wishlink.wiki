@@ -13,10 +13,12 @@
 * id : `service@ledsed.com`
 * AppID：`wx7d2407c862aeda7b`
 * AppSecret：`8f4bb1d0bf4d71024b9d11825e80c771`
+* 回调地址 : `http://121.41.162.102/wishlink-payment/wechat/callback`
 
 ### 支付宝
 * id : `ledsed@qq.com`
 * 合作伙伴身份（PID） : `2088021598577909 `
+* 回调地址 : `http://121.41.162.102/wishlink-payment/alipay/callback`
 * RSA密钥 : 
   * 密钥:
 MIICXAIBAAKBgQDMH+fSh0BmB/Wi9VYl4XNvCHyeHXWzIkcJnGJ7t2Vulcru+RLieupPiwqY5laIEERrKOVXWFfRwr1yFpg17zK772ipkUnZuY8ZBomPWPEQWCWE6WpbYuG3ipn9rMHJ4MWKopsTHQ2ieNyFOFZuCsBu7iADoj9Vuj71ivfeCfOVCwIDAQABAoGAWtRPqYR5iW09Rjf5D34UiXGzUgA14XH9Pi+SOw7OWbjZxiCa4KBlJuPt4T+NfZoPd8eI1ab/3NzUw7F+JXG8lsxfYXNEewfSuaXQyXUvark8AfX7gp74fgAuQVqdEQJ60uM++FWv6l+tWUfB5YzS8ODbIhTnZ+sBAaO6jDDfYsECQQDqN4H8IA8rZKbPo0gPhR9/oyWQG+vyDoQEZdN/+C1vBlmkhUXqiQMwZNXwS53IEMUshC0dDzECrmvzc7hz/qaxAkEA3xvt/V1+h8tzCO5lbr2HiFZPq6LhMFz2mF+EbahGA8VKC77uxz30UM9ARpecJQuluE2qYaOyby+m2mO4NczeewJAec9MhveVbBf4uVxOCeROMW+EBaK/3y+1cSQUDyXfWzKORIYbipKfWffXXBW3hWlTYoeLfuV7s81Kz16Lu6fgwQJAH6PIVlwB66QQhj24qMG8DLugxMhugvtMBUPWde6dLz+1RoEnP54rnaImjVxGyoIiWEa7WOlsDpSFZwcpQofxLQJBAKb29nxJLNJcThG1/WTz4zNLGbUa7fr8g/xKjL1jlAjozckxt0bkjyRDhJbKSIQHgdrYKSiDe98/WlvW5hyQwo0=
