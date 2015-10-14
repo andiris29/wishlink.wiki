@@ -380,6 +380,7 @@
  * @method get
  * @return {db.item[]} res.data.items
  * @return {boolean} res.data.items[].__context.favoritedByCurrentUser
+ * @return {int} res.data.items[].__context.numTrades
  */
 ```
 
