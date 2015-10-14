@@ -41,13 +41,12 @@
 
 ### T01-Search
 * `初始化` trend/keywords
-* `每隔6秒` trend/keywords
 * `初始化` report/numTrades
 * `每隔2秒` report/numTrades
 
 ### T02-SearchResult
-* `初始化` search/search
-* `搜索` search/search
+* `初始化` itemFeeding/search
+* `搜索` itemFeeding/search
 * `点击五角星` item/favorite, item/unfavorite
 
 ### T03-SearchHelper
@@ -83,6 +82,7 @@
 ### T11-SearchSuggestion
 * `未输入关键字` user/get
 * `输入关键字` suggestion/any
+* `清空历史纪录` user/clearSearchHistory
 
 ### T11-SearchSuggestion-name
 * `输入关键字` suggestion/name

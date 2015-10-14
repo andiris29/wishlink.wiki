@@ -188,16 +188,34 @@
  */
 ```
 
-### 搜索
-* search/search [paging]
+* user/removeRecommendedItem [validateLogin]
 ```javascript
 /**
- * 调用 SearchService.search
- * 将 req.keyword 保存至 user.searchHistory
+ * 删除推荐商品
  *
- * @method get
- * @param {string} req.keyword
- * @return {db.item[]} res.data.items
+ * @method post
+ * @param {db.item._id} req._id
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/removeAllRecommendedItems [validateLogin]
+```javascript
+/**
+ * 删除所有推荐商品
+ *
+ * @method post
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/clearSearchHistory [validateLogin]
+```javascript
+/**
+ * 移除搜索历史
+ *
+ * @method post
+ * @return {db.user} res.data.user
  */
 ```
 
@@ -362,6 +380,18 @@
  * @method get
  * @return {db.item[]} res.data.items
  * @return {boolean} res.data.items[].__context.favoritedByCurrentUser
+ */
+```
+
+* itemFeeding/search [paging]
+```javascript
+/**
+ * 调用 SearchService.search
+ * 将 req.keyword 保存至 user.searchHistory
+ *
+ * @method get
+ * @param {string} req.keyword
+ * @return {db.item[]} res.data.items
  */
 ```
 
