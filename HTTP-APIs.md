@@ -562,7 +562,7 @@
 ```javascript
 /**
  * @method get
- * @return {db.trade[]} res.data.trades
+ * @return {db.trade[]} res.data.trades, populate itemRef, ownerRef
  */
 ```
 
