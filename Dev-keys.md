@@ -14,6 +14,8 @@
 * AppID：`wx7d2407c862aeda7b`
 * AppSecret：`8f4bb1d0bf4d71024b9d11825e80c771`
 * 回调地址 : `http://121.41.162.102/wishlink-payment/wechat/callback`
+* 商户ID(mchID) : `1273718601`
+* 支付密钥 : `1qaz2wsx3edc4rfv1234qwerasdfzxcv`
 
 ### 支付宝
 * id : `ledsed@qq.com`
