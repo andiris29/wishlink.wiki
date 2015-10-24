@@ -1,6 +1,14 @@
 ### 通用
 * `打开 App` user/get
+* `打开 App` user/loginAsGuest
+
 * `追踪位置` geo/trace
+
+### U01-Login
+* TBD
+
+### U06-Register
+* TBD
 
 ### U01-Login
 * `微信登录` user/loginViaWeixin
@@ -16,17 +24,12 @@
 ##### U02-User_buyer
 * `初始化` tradeFeeding/asBuyer
 * `浏览时` trade/read
-* `撤单` trade/cancel
-* `确认收货` trade/receipt
-* `投诉` trade/complaint
 
 ##### U02-User_seller
 * `初始化` tradeFeeding/asSeller
 * `浏览时` trade/read
-* `取消抢单` trade/unassign
-* `投诉` trade/complaint
 
-### U03-UserSetting
+### U02-User_setting
 * `登出` user/logout
 * `编辑昵称` user/update
 * `编辑支付宝账户` user/update
@@ -39,10 +42,21 @@
 ### U05-CreateReceiver
 * `保存` user/saveReceiver
 
+### U07-TradeDetail_buyer
+* `撤单` trade/cancel
+* `确认收货` trade/receipt
+* `投诉` trade/complaint
+
+### U07-TradeDetail_seller
+* `取消抢单` trade/unassign
+* `投诉` trade/complaint
+
 ### T01-Search
 * `初始化` trend/keywords
 * `初始化` report/numTrades
 * `每隔2秒` report/numTrades
+* `初始化` user/get
+* `输入关键字` suggestion/any
 
 ### T02-SearchResult
 * `初始化` itemFeeding/search
@@ -69,7 +83,6 @@
 ### T06-Item
 * `初始化` tradeFeeding/byItem
 * `选择城市` tradeFeeding/byItem
-* `抢单` trade/assignToMe
 * `跟单` trade/create
 * `点击五角星` item/favorite, item/unfavorite
 
@@ -94,3 +107,6 @@
 ### T11-SearchSuggestion-country
 * `未输入关键字` trend/country
 * `输入关键字` suggestion/country
+
+### T14-AssignToMeConfirm
+* `抢单` trade/assignToMe

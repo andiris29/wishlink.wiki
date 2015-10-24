@@ -94,7 +94,8 @@
 ```javascript
 /**
  * 微信登录
- * 调用 NotificationService.unbind 绑定该 registrationId 与当前用户
+ * 新用户时，调用 NotificationService.bind 绑定该 registrationId 与当前用户
+ * 新用户时，调用 RecommendationService 向用户推荐商品
  * 
  * @method post
  * @param {string} req.code
@@ -107,7 +108,8 @@
 ```javascript
 /**
  * 微博登录
- * 调用 NotificationService.unbind 绑定该 registrationId 与当前用户
+ * 新用户时，调用 NotificationService.bind 绑定该 registrationId 与当前用户
+ * 新用户时，调用 RecommendationService 向用户推荐商品
  *
  * @method post
  * @param {string} req.access_token
