@@ -1,3 +1,13 @@
+### SmsService
+```javascript
+/**
+ * 通过 容联云 发送短消息给该手机
+ */
+SmsService.send = function(mobile, message) {
+}
+
+```
+
 ### GeoService
 
 ```javascript

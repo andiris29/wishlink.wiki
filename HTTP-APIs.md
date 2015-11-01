@@ -66,27 +66,84 @@
 ```
 
 ### 用户
+* user/requestBindMobile
+```javascript
+/**
+ * 验证 mobileVerification 是否已经存在，并且 create 在 1分钟以内
+ * 随机生成一个 100000 - 999999 的数字，并调用 SmsService.send 发送给用户
+ * 将手机号以 mobileVerification.mobile 为关键字存入 session
+ * 将生成的验证码以 mobileVerification.code 为关键字存入 session
+ * 将生成的时间以 mobileVerification.create 为关键字存入 session
+ * 
+ * @method post
+ * @param {string} req.mobile
+ *
+ * @return {string} res.metadata.err.code
+ * 		ERR_INVALID_MOBILE
+ * 		ERR_FREQUENT_REQUEST
+ */
+```
+
+* user/bindMobile
+```javascript
+/**
+ * 验证 req.code 是否和 session 中的一致
+ * 如果一致，将 req.mobile 存入 db
+ * 
+ * @method post
+ * @param {string} req.code
+ * @return
+ * 		ERR_INVALID_CODE
+ * 		ERR_MOBILE_ALREADY_EXIST
+ */
+```
+
 * user/get
 ```javascript
 /**
  * 获取当前登录用户
- * 如果无法获取，则调用 NotificationService.unbind 解除该 registrationId 对应的所有绑定
  * 
  * @method get
- * @param {string} [req.registrationId]
  * @return {db.user} res.data.user
+ */
+```
+
+* user/loginAsGuest
+```javascript
+/**
+ * 创建一个 User，role 为 Guest
+ * 
+ * @method post
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/register
+```javascript
+/**
+ * 验证当前 session 中的用户的 role 是否为 Guest
+ * 验证 req.mobile 是否已经和 db 中的一致
+ * 调用 RecommendationService 向用户推荐商品
+ * 
+ * @method post
+ * @param {string} req.nickname
+ * @param {string} req.password
+ * @param {string} req.mobile
+ * @return {db.user} res.data.user
+ * 		ERR_INVALID_MOBILE
  */
 ```
 
 * user/login
 ```javascript
 /**
- * 登录
+ * 登录，更新 session
  * 
  * @method post
- * @param {string} req.nickname
+ * @param {string} req.mobile
  * @param {string} req.password
  * @return {db.user} res.data.user
+ * 		ERR_INVALID_PASSWORD
  */
 ```
 
@@ -94,12 +151,11 @@
 ```javascript
 /**
  * 微信登录
- * 新用户时，调用 NotificationService.bind 绑定该 registrationId 与当前用户
- * 新用户时，调用 RecommendationService 向用户推荐商品
+ * 如果该微信用户在 db 中不存在，则创建一个 User，role 为 Guest（类似 user/loginAsGuest）
+ * 如果该微信用户在 db 中已存在，则更新 session（类似 user/login）
  * 
  * @method post
  * @param {string} req.code
- * @param {string} req.registrationId
  * @return {db.user} res.data.user
  */
 ```
@@ -108,13 +164,12 @@
 ```javascript
 /**
  * 微博登录
- * 新用户时，调用 NotificationService.bind 绑定该 registrationId 与当前用户
- * 新用户时，调用 RecommendationService 向用户推荐商品
+ * 如果该微信用户在 db 中不存在，则创建一个 User，role 为 Guest（类似 user/loginAsGuest）
+ * 如果该微信用户在 db 中已存在，则更新 session（类似 user/login）
  *
  * @method post
  * @param {string} req.access_token
  * @param {string} req.uid
- * @param {string} req.registrationId
  * @return {db.user} res.data.user
  */
 ```
@@ -122,11 +177,31 @@
 * user/logout [validateLogin]
 ```javascript
 /**
- * 调用 NotificationService.unbind 解除该 registrationId 与当前用户的绑定
  * 登出
  *
  * @method post
+ */
+```
+
+* user/bindRegistrationId
+```javascript
+/**
+ * 调用 NotificationService.bind 绑定该 registrationId 与当前用户
+ *
+ * @method post
  * @param {string} req.registrationId
+ * @return {db.user} res.data.user
+ */
+```
+
+* user/unbindRegistrationId
+```javascript
+/**
+ * 调用 NotificationService.unbind 解除该 registrationId 与当前用户的绑定
+ *
+ * @method post
+ * @param {string} req.registrationId
+ * @return {db.user} res.data.user
  */
 ```
 
@@ -380,7 +455,7 @@
 ```javascript
 /**
  * @method get
- * @return {db.item[]} res.data.items
+ * @return {db.item[]} res.data.items with populate ownerRef
  * @return {boolean} res.data.items[].__context.favoritedByCurrentUser
  * @return {int} res.data.items[].__context.numTrades
  */
@@ -560,11 +635,19 @@
  */
 ```
 
+* trade/query
+```javascript
+/**
+ * @method get
+ * @return {db.trade} res.data.trade, populate itemRef, ownerRef, assigneeRef
+ */
+```
+
 * tradeFeeding/* [paging]
 ```javascript
 /**
  * @method get
- * @return {db.trade[]} res.data.trades, populate itemRef, ownerRef
+ * @return {db.trade[]} res.data.trades, populate itemRef
  */
 ```
 

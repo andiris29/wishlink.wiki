@@ -1,5 +1,7 @@
 Key|Code|语义
 ---|---|---
+user.role|0|Guest
+user.role|1|User
 item.status|0|审核中
 item.status|1|审核通过
 item.status|2|审核失败

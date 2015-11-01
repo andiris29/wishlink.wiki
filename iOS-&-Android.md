@@ -1,14 +1,19 @@
 ### 通用
 * `打开 App` user/get
 * `打开 App` user/loginAsGuest
+* `极光` user/bindRegistrationId
 
 * `追踪位置` geo/trace
 
 ### U01-Login
-* TBD
+* `登陆` user/login
+* `微博登陆` user/loginViaWeibo
+* `微信登陆` user/loginViaWeixin
 
 ### U06-Register
-* TBD
+* `发送验证码` user/requestBindMobile
+* `注册` user/bindMobile
+* `注册` user/register
 
 ### U01-Login
 * `微信登录` user/loginViaWeixin
@@ -31,6 +36,7 @@
 
 ### U02-User_setting
 * `登出` user/logout
+* `登出` user/unbindRegistrationId
 * `编辑昵称` user/update
 * `编辑支付宝账户` user/update
 * `编辑头像` user/updatePortrait
@@ -43,11 +49,13 @@
 * `保存` user/saveReceiver
 
 ### U07-TradeDetail_buyer
+* `初始化` trade/query
 * `撤单` trade/cancel
 * `确认收货` trade/receipt
 * `投诉` trade/complaint
 
 ### U07-TradeDetail_seller
+* `初始化` trade/query
 * `取消抢单` trade/unassign
 * `投诉` trade/complaint
 
