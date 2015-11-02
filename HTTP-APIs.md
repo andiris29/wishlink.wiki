@@ -122,15 +122,17 @@
 ```javascript
 /**
  * 验证当前 session 中的用户的 role 是否为 Guest
+ *      ERR_DUPLICATE_REGISTER
  * 验证 req.mobile 是否已经和 db 中的一致
+ *      ERR_INVALID_MOBILE
  * 调用 RecommendationService 向用户推荐商品
- * 
+ *
  * @method post
  * @param {string} req.nickname
  * @param {string} req.password
  * @param {string} req.mobile
  * @return {db.user} res.data.user
- * 		ERR_INVALID_MOBILE
+ *      
  */
 ```
 
