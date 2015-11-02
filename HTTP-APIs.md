@@ -296,6 +296,17 @@
  */
 ```
 
+* user/fetch
+```javascript
+/**
+ * 批量查询用户信息
+ *
+ * @method get
+ * @param {string[]} req._ids
+ * @return {db.user[]} res.data.user
+ */
+```
+
 ### 搜索建议
 * suggestion/* [paging]
 ```javascript
