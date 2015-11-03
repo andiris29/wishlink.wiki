@@ -78,7 +78,7 @@
  * @method post
  * @param {string} req.mobile
  *
- * @return {string} res.metadata.err.code
+ * @return {string} res.data.code
  * 		ERR_INVALID_MOBILE
  * 		ERR_FREQUENT_REQUEST
  */
