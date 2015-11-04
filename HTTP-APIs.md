@@ -369,21 +369,21 @@
 * trend/country
 ```javascript
 /**
- * 调用 SearchTrendService.queryItems
+ * 调用 SearchTrendService.queryCounties
  */
 ```
 
 * trend/brand
 ```javascript
 /**
- * 调用 SearchTrendService.queryCounties
+ * 调用 SearchTrendService.queryBrands
  */
 ```
 
 * trend/category
 ```javascript
 /**
- * 调用 SearchTrendService.queryBrands
+ * 调用 SearchTrendService.queryCategories
  */
 ```
 
@@ -421,6 +421,8 @@
  * @param {number} req.price
  * @param {string} req.spec
  * @param {string} [req.notes]
+ *
+ * 		ERR_INVALID_COUNTRY
  */
 ```
 
@@ -474,6 +476,13 @@
  */
 ```
 
+* itemFeeding/hot
+```javascript
+/**
+ * 调用 SearchTrendService.queryItems 获得最热商品
+ */
+```
+
 * itemFeeding/search [paging]
 ```javascript
 /**
@@ -482,7 +491,6 @@
  *
  * @method get
  * @param {string} req.keyword
- * @return {db.item[]} res.data.items
  */
 ```
 
