@@ -479,7 +479,7 @@
 * itemFeeding/hot
 ```javascript
 /**
- * 调用 SearchTrendService.queryItems 获得最热商品
+ * 按照 item.weight 倒叙查询 items
  */
 ```
 
