@@ -251,8 +251,9 @@ SearchSuggestionService.queryBrand = function(keyword, pageNo, pageSize, callbac
  * @callback queryXxx~callback
  * @param {string} err
  * @param {object[]} trends
+ * @param {string} [trends[]._id]
  * @param {string} trends[].name
- * @param {string} trends[].icon
+ * @param {string} [trends[].icon]
  * @param {int} trends[].weight
  */
 SearchTrendService.queryXxx = function(pageNo, pageSize, callback) {
