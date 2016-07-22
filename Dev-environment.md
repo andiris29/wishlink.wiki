@@ -5,7 +5,7 @@
 
 * 服务器端工具: SSH/FTP
   * 地址:  121.41.162.102
-  * 用户:  admin/1q2w3e4r
+  * 用户:  admin
 
 * 应用服务：NodeJS
   * 地址：TBD
