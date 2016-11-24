@@ -38,5 +38,5 @@
 ##### 注
 * 相关 xml 设计图使用 [Draw.io] 查看
 
-[jianguoyun]: https://jianguoyun.com/p/DRWNB0cQ2-HfBRjoog0
+[jianguoyun]: https://www.jianguoyun.com/p/DfighzQQ2-HfBRjKgyE
 [Draw.io]: https://chrome.google.com/webstore/detail/drawio-desktop/pebppomjfocnoigkeepgbmcifnnlndla?utm_source=chrome-ntp-icon
